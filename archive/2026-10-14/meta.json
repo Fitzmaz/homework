@@ -1,0 +1,147 @@
+{
+  "date": "2026-10-14",
+  "collectedAt": "2026-10-14T17:28:46",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "以上是今天的拼音默写情况。我们平时的拼写练习比较少，这次默写有一定难度，能拿全对的小朋友非常棒哦，再接再厉[赞]这次默写检验出部分小朋友bd和ln不分的情况，回家之后加强巩固，不仅要会认读，还要能运用，拼写正确。**错三个以上的孩子今晚要多花点时间巩固拼写，明天来校继续默写。**今天下午外出培训，来不及批改孩子们的订正了，提醒孩子们明天继续把听写本带来批改订正。",
+        "10.14\n1.七彩星期三P6学会自己叠衣服\n2.课作本P19-20未完成的孩子回家补好",
+        "（文件：钱塘小学致学生家长的一封信.docx）",
+        "（附件 钱塘小学致学生家长的一封信.docx，见 files/03_钱塘小学致学生家长的一封信.docx）",
+        "（文件：附件4-1省学生资助对象认定申请表.doc）",
+        "（附件 附件4-1省学生资助对象认定申请表.doc，见 files/04_附件4-1省学生资助对象认定申请表.doc）"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-10-14 13:40:52"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-10-14 13:40:52"
+        },
+        {
+          "path": "files/03_钱塘小学致学生家长的一封信.docx",
+          "name": "钱塘小学致学生家长的一封信.docx",
+          "kind": "other",
+          "time": "2026-10-14 16:19:55"
+        },
+        {
+          "path": "files/04_附件4-1省学生资助对象认定申请表.doc",
+          "name": "附件4-1省学生资助对象认定申请表.doc",
+          "kind": "other",
+          "time": "2026-10-14 16:20:01"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgrodmnOWXF41z2yhDnfVQiQ==",
+          "time": "2026-10-14 13:40:52",
+          "sender": "沈佳敏",
+          "text": "[图片消息](mediaId=$iwEcAqNqcGcDAQTRCj8F0QcQBrCdCEYeIJfKQwqf2aFQKYAAB9IawSTJCAAJomltCgAL0gADfdg)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-10-14 13:40:52"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-10-14 13:40:52"
+            }
+          ]
+        },
+        {
+          "messageId": "msgJtma3G6ENpnYQ1KTnBdsLQ==",
+          "time": "2026-10-14 13:40:56",
+          "sender": "沈佳敏",
+          "text": "以上是今天的拼音默写情况。我们平时的拼写练习比较少，这次默写有一定难度，能拿全对的小朋友非常棒哦，再接再厉[赞]这次默写检验出部分小朋友bd和ln不分的情况，回家之后加强巩固，不仅要会认读，还要能运用，拼写正确。**错三个以上的孩子今晚要多花点时间巩固拼写，明天来校继续默写。**今天下午外出培训，来不及批改孩子们的订正了，提醒孩子们明天继续把听写本带来批改订正。",
+          "resources": []
+        },
+        {
+          "messageId": "msgOI2WFmb17761X5O3y2F3jg==",
+          "time": "2026-10-14 13:41:05",
+          "sender": "沈佳敏",
+          "text": "10.14\n1.七彩星期三P6学会自己叠衣服\n2.课作本P19-20未完成的孩子回家补好",
+          "resources": []
+        },
+        {
+          "messageId": "msgU1IMuNHVamubKwsXj9rGSw==",
+          "time": "2026-10-14 16:19:55",
+          "sender": "沈佳敏",
+          "text": "[文件] 钱塘小学致学生家长的一封信.docx fileId: Exel2BLV5pPND1E3cpaqGpgBWgk9rpMq",
+          "resources": [
+            {
+              "path": "files/03_钱塘小学致学生家长的一封信.docx",
+              "name": "钱塘小学致学生家长的一封信.docx",
+              "kind": "other",
+              "time": "2026-10-14 16:19:55"
+            }
+          ]
+        },
+        {
+          "messageId": "msgg3F9nr9bEzjyQbcHOBBLZA==",
+          "time": "2026-10-14 16:20:01",
+          "sender": "沈佳敏",
+          "text": "[文件] 附件4-1省学生资助对象认定申请表.doc fileId: 7QG4Yx2JpnYblP0diqNlGLeZW9dEq3XD",
+          "resources": [
+            {
+              "path": "files/04_附件4-1省学生资助对象认定申请表.doc",
+              "name": "附件4-1省学生资助对象认定申请表.doc",
+              "kind": "other",
+              "time": "2026-10-14 16:20:01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：10.14数学反馈.pdf）",
+        "（10.14数学反馈.pdf 提取）\n10 月 14 日数学反馈\n★学习内容：\n《5 以内数的认识和加减法》单元的巩固练习+补充拓展：\n1. 分与合：有序写出 2~5 的分与合，并能灵活运用；\n2. 有序写算式\n3.比大小\n4.把 0、1、2、3、4、5 都填在□里，使算式成立。（每个数在每组算式中只能\n用一次）\n★回家任务：\n1. 口答《口算》P5，每列分开计时。\n2. 复习第一单元《5 以内数的认识和加、减法》。"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/05_10.14数学反馈.pdf",
+          "name": "10.14数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-10-14 15:36:39",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgbQT4OazLqWiflFQJ4zViNg==",
+          "time": "2026-10-14 15:36:39",
+          "sender": "章旦旦",
+          "text": "[文件] 10.14数学反馈.pdf fileId: DnRL6jAJMP7Ewybei9n9ma2gVyMoPYe1",
+          "resources": [
+            {
+              "path": "files/05_10.14数学反馈.pdf",
+              "name": "10.14数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-10-14 15:36:39",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

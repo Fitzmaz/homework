@@ -1,0 +1,189 @@
+{
+  "date": "2026-09-01",
+  "collectedAt": "2026-09-23T11:27:39",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "9月没有课后服务，每天放学时间都是15:50，大家准时来接哦@家长",
+        "9.1语文  \n1.《金色钱塘成长手册》相当于九月的家校联系本，每天记录1页，需要家长协助孩子一起完成。今天做第一页。锻炼项目写跳绳，每天练习一分钟跳绳三次，记录最高个数。家长留言部分可以让孩子说说一天学习的感受，家长帮忙记录。  \n2.读背语文书P12两句话，说说意思。  \n3.练习握笔姿势，在成长手册上书写自己的名字。部分孩子的握笔姿势还是存在问题（笔杆落在虎口❌食指、拇指捏得太低❌）回家多关注，及时纠正。",
+        "今天在校的照片更新在群文件夹[比心]",
+        "【温馨提示】  \n1. 今天检查了孩子们的个人文具，还有部分同学没有在文具上做好姓名标记。请家长们留意。**给所有文具贴上姓名贴，方便遗失后认领**。  \n2. 午睡时段，部分孩子还没有准备午睡眼罩。佩戴眼罩的孩子更容易安静入睡，减少翻动，休息质量会更好。还未准备**眼罩**的家长，请尽快为孩子配备，谢谢配合[抱拳]@家长"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg",
+        "files/03_图片.jpg",
+        "files/04_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-01 16:11:02"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-01 16:11:02"
+        },
+        {
+          "path": "files/03_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-01 17:03:16"
+        },
+        {
+          "path": "files/04_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-01 17:03:16"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgn1rqHA6/rmsihRqX/4VHxw==",
+          "time": "2026-09-01 15:02:08",
+          "sender": "沈佳敏",
+          "text": "9月没有课后服务，每天放学时间都是15:50，大家准时来接哦@家长 ",
+          "resources": []
+        },
+        {
+          "messageId": "msg4RyXlq42Gv66kXaKSZjmAw==",
+          "time": "2026-09-01 16:11:02",
+          "sender": "沈佳敏",
+          "text": "9.1语文  \n1.《金色钱塘成长手册》相当于九月的家校联系本，每天记录1页，需要家长协助孩子一起完成。今天做第一页。锻炼项目写跳绳，每天练习一分钟跳绳三次，记录最高个数。家长留言部分可以让孩子说说一天学习的感受，家长帮忙记录。  \n2.读背语文书P12两句话，说说意思。  \n3.练习握笔姿势，在成长手册上书写自己的名字。部分孩子的握笔姿势还是存在问题（笔杆落在虎口❌食指、拇指捏得太低❌）回家多关注，及时纠正。[图片消息](mediaId=@lQDPJxNrJXG7IGfNBQDNA8Cwbh6VJjLl7asKaJP6yswHAA)[图片消息](mediaId=@lQDPKIWRlJGMwWfNBerNBKKwN66x0TFr6qAKaJP6yswHAQ)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-01 16:11:02"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-01 16:11:02"
+            }
+          ]
+        },
+        {
+          "messageId": "msgU5KkD2R/GQKBsya2Uk7JCg==",
+          "time": "2026-09-01 17:03:16",
+          "sender": "沈佳敏",
+          "text": "[图片消息](mediaId=$iwEcAqNqcGcDAQTRBLYF0QQ6BrDucK7mhT2mfgpoq5gEB2sAB9IawSTJCAAJomltCgAL0gACQHs)",
+          "resources": [
+            {
+              "path": "files/03_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-01 17:03:16"
+            },
+            {
+              "path": "files/04_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-01 17:03:16"
+            }
+          ]
+        },
+        {
+          "messageId": "msg70dqNrJJUMHXrWBeHwoAZA==",
+          "time": "2026-09-01 17:03:38",
+          "sender": "沈佳敏",
+          "text": "今天在校的照片更新在群文件夹[比心]",
+          "resources": []
+        },
+        {
+          "messageId": "msgofOUT2gwqgABxdyVqC9vzw==",
+          "time": "2026-09-01 18:14:51",
+          "sender": "沈佳敏",
+          "text": "【温馨提示】  \n1. 今天检查了孩子们的个人文具，还有部分同学没有在文具上做好姓名标记。请家长们留意。**给所有文具贴上姓名贴，方便遗失后认领**。  \n2. 午睡时段，部分孩子还没有准备午睡眼罩。佩戴眼罩的孩子更容易安静入睡，减少翻动，休息质量会更好。还未准备**眼罩**的家长，请尽快为孩子配备，谢谢配合[抱拳]@家长",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "还没来接，抓紧哦。在门口",
+        "（文件：9.1数学反馈.pdf）",
+        "（9.1数学反馈.pdf 提取）\n9 月 1 日数学反馈\n★学习课堂常规，练习口令。（请家长扮演老师，陪孩子练一练）\n★学会做好课前准备，作业本在下，数学书在中，文具盒最上面。请\n在家认一认本子，练一练整理。\n★有序数数：边打勾边数数。（《课本》P2、3）\n★规范书写：数字“1”。（《课本》P15）\n描 6 写 4，没得到 4☆的孩子可以继续修改，明天找我过关换积分。\n★新发积分存折，每天收到的积分及时贴到存折里。（存折贴上姓名\n贴放家里，每月上交一次）"
+      ],
+      "images": [
+        "files/05_图片.jpg",
+        "files/06_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/05_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-01 15:57:20"
+        },
+        {
+          "path": "files/06_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-01 15:57:20"
+        },
+        {
+          "path": "files/07_9.1数学反馈.pdf",
+          "name": "9.1数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-09-01 16:18:19",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgyMoH/BmDjSgVKJjBDgs1yQ==",
+          "time": "2026-09-01 15:57:20",
+          "sender": "章旦旦",
+          "text": "[图片消息](mediaId=$iwEcAqNqcGcDAQTRBE8F0QeABrBhMflt_q50uQponIAyyc0AB9IiSk9wCAAJomltCgAL0gAC8Eg)",
+          "resources": [
+            {
+              "path": "files/05_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-01 15:57:20"
+            },
+            {
+              "path": "files/06_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-01 15:57:20"
+            }
+          ]
+        },
+        {
+          "messageId": "msgO2OXIoh5DKKBUYg8etPPdw==",
+          "time": "2026-09-01 15:57:39",
+          "sender": "章旦旦",
+          "text": "还没来接，抓紧哦。在门口",
+          "resources": []
+        },
+        {
+          "messageId": "msgBDTu/GrowIqvSfohNWrQHg==",
+          "time": "2026-09-01 16:18:19",
+          "sender": "章旦旦",
+          "text": "[文件] 9.1数学反馈.pdf fileId: NkDwLng8ZOeEkxAjf3gX5Z2jWKMEvZBY",
+          "resources": [
+            {
+              "path": "files/07_9.1数学反馈.pdf",
+              "name": "9.1数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-09-01 16:18:19",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

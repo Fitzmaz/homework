@@ -1,0 +1,140 @@
+{
+  "date": "2026-09-21",
+  "collectedAt": "2026-09-23T11:14:58",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "@曹湛家长(家长) @陈树泓家长(家长) @方伦铄妈妈(家长) @黄若水家长(家长) @黄墨寒家长(家长) @刘昕翊家长(家长) @宋虞尚坤家长(家长) @吴睿家长(家长) @夏沫家长(家长) @徐宸熠家长(家长) @杨澄则家长(家长) @叶璂宸家长(家长) @俞芯柠家长(家长) @查昕宇家长(家长) @张若愚家长(家长) @张子玲家长(家长) @张梓铄家长(家长) @郑书锦妈妈(家长) 以上家长请尽快确认课后服务报名情况[抱拳]",
+        "@家长  家长好！  \n       食堂工作事关孩子饮食健康与安全。为让孩子们在校吃饱、吃好，分管教师、食堂工作人员认真履职，各班老师细致做好中餐管理，感谢各位家长一直以来的理解和支持。  \n       一学期一次的食堂满意度调查，能够有效评估食堂工作的开展情况，倾听家长心声。**期待大家积极参与问卷，提出宝贵建议，**携手守护孩子们的餐桌。**完成问卷请接龙，谢谢！**[抱拳][送花花]",
+        "9.21语文\n1.语文书P18儿歌读给家长听\n2.写字本BP8-9两页未完成的孩子回家补好"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg",
+        "files/03_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-21 10:28:29"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-21 10:28:29"
+        },
+        {
+          "path": "files/03_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-21 14:35:12"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgMJsVWG8QNidZOLSkGksG2g==",
+          "time": "2026-09-21 06:30:59",
+          "sender": "沈佳敏",
+          "text": "@曹湛家长(家长) @陈树泓家长(家长) @方伦铄妈妈(家长) @黄若水家长(家长) @黄墨寒家长(家长) @刘昕翊家长(家长) @宋虞尚坤家长(家长) @吴睿家长(家长) @夏沫家长(家长) @徐宸熠家长(家长) @杨澄则家长(家长) @叶璂宸家长(家长) @俞芯柠家长(家长) @查昕宇家长(家长) @张若愚家长(家长) @张子玲家长(家长) @张梓铄家长(家长) @郑书锦妈妈(家长) 以上家长请尽快确认课后服务报名情况[抱拳]",
+          "resources": []
+        },
+        {
+          "messageId": "msgVCYh/PE3ZkZpdk2ZHm61Cg==",
+          "time": "2026-09-21 10:28:29",
+          "sender": "沈佳敏",
+          "text": "[图片消息](mediaId=$iwEdAqNqcGcDAQTRC0AF0Q8ABrAycszmwMND0AqCC3jhj1cAB9IP3sovCAAJomltCgEL0gBEy0I)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-21 10:28:29"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-21 10:28:29"
+            }
+          ]
+        },
+        {
+          "messageId": "msgcqYNlxrFIGZ3boijKlgSGg==",
+          "time": "2026-09-21 14:35:12",
+          "sender": "沈佳敏",
+          "text": "@家长  家长好！  \n       食堂工作事关孩子饮食健康与安全。为让孩子们在校吃饱、吃好，分管教师、食堂工作人员认真履职，各班老师细致做好中餐管理，感谢各位家长一直以来的理解和支持。  \n       一学期一次的食堂满意度调查，能够有效评估食堂工作的开展情况，倾听家长心声。**期待大家积极参与问卷，提出宝贵建议，**携手守护孩子们的餐桌。[图片消息](mediaId=@lQDPJwjT8Tns4_PNAgDNAgCwWJOgsvbWmQsKgkl31mUHAA)**完成问卷请接龙，谢谢！**[抱拳][送花花]",
+          "resources": [
+            {
+              "path": "files/03_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-21 14:35:12"
+            }
+          ]
+        },
+        {
+          "messageId": "msghAzzyMdGce9OJAFOpPi6HA==",
+          "time": "2026-09-21 14:35:48",
+          "sender": "沈佳敏",
+          "text": "chains\ndingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Fpage%2Flink%3Furl%3Dhttps%253A%252F%252Fn.dingtalk.com%252Fdingding%252Fh5-group-note%252Fdetail%252Findex.html%253Fcid%253D76192041933%2526formCode%253DPROC-56433B5C-CDA4-451B-8355-AD42B39FA3EC-ding237a6e0498246a0924f2f5cc6abecb85%2526msgType%253Dreply%2526from%253Dstatistics%2526dd_darkmode%253Dtrue%26pc_slide%3Dtrue%26title%3D%E7%BE%A4%E6%8E%A5%E9%BE%99&mobileLink=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fh5-group-note%2Fdetail%2Findex.html%3Fcid%3D76192041933%26formCode%3DPROC-56433B5C-CDA4-451B-8355-AD42B39FA3EC-ding237a6e0498246a0924f2f5cc6abecb85%26msgType%3Dreply%26from%3Dstatistics%26dd_progress%3Dfalse%26dd_darkmode%3Dtrue%26dd_mini_app_id%3D992024102910214905%26target%3Dpanel%26from%3dstatistics\n[{\"text\":{\"zh_Hans\":\"食堂满意度调查，完成后接龙：孩子姓名+已完成\"},\"type\":\"TITLE\"},{\"text\":{\"zh_Hans\":\"沈佳敏老师发起，已有37人参加\"},\"type\":\"DESCRIPTION\"},{\"ranks\":[{\"icon\":\"@lALPGoU8dTwCWFVISA\",\"id\":\"chains\",\"title\":\" \"},{\"icon\":\"@lALPGpNyb88cVyJISA\",\"avatar\":{\"nickname\":\"俞芯柠\"},\"id\":\"d8308151-448c-4e79-8da9-52501452fcfb###已完成\\n\",\"title\":\"俞芯柠 已完成\\n\"},{\"icon\":\"@lALPGojJ8-DBxIBISA\",\"avatar\":{\"nickname\":\"朱星尘\"},\"id\":\"1bb28b4e-b724-4585-8155-0a57c7fecb23###已完成\",\"title\":\"朱星尘 已完成\"}],\"type\":\"RANK\"}]\n[\"chains_write\"]\n{\"color\":\"#FF9F00\",\"icon\":\"@lALPDetfRJ-6-xEwMA\",\"text\":{\"zh_Hans\":\"群接龙\"}}\n[{\"id\":\"chains_write\",\"text\":{\"zh_Hans\":\"立即接龙\"},\"type\":\"JUMP\",\"url\":\"dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Fpage%2Flink%3Furl%3Dhttps%253A%252F%252Fn.dingtalk.com%252Fdingding%252Fh5-group-note%252Fdetail%252Findex.html%253Fcid%253D76192041933%2526formCode%253DPROC-56433B5C-CDA4-451B-8355-AD42B39FA3EC-ding237a6e0498246a0924f2f5cc6abecb85%2526msgType%253Dreply%2526from%253Dstatistics%2526dd_darkmode%253Dtrue%26pc_slide%3Dtrue%26title%3D%E7%BE%A4%E6%8E%A5%E9%BE%99&mobileLink=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fh5-group-note%2Fdetail%2Findex.html%3Fcid%3D76192041933%26formCode%3DPROC-56433B5C-CDA4-451B-8355-AD42B39FA3EC-ding237a6e0498246a0924f2f5cc6abecb85%26msgType%3Dreply%26from%3Dstatistics%26dd_progress%3Dfalse%26dd_darkmode%3Dtrue%26dd_mini_app_id%3D992024102910214905%26target%3Dpanel\",\"status\":\"NORMAL\"}]",
+          "resources": []
+        },
+        {
+          "messageId": "msgVJqzmSkS/8NaI7FXuVMcVQ==",
+          "time": "2026-09-21 16:14:39",
+          "sender": "沈佳敏",
+          "text": "9.21语文\n1.语文书P18儿歌读给家长听\n2.写字本BP8-9两页未完成的孩子回家补好",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：9.21数学反馈.pdf）",
+        "（9.21数学反馈.pdf 提取）\n9 月 21 日数学反馈\n★学习内容：\n①如何用立体图形搭得又稳又高：\n稳：球要放在3个长方体上面才稳，长方体要横着放才稳，圆柱要竖\n着放才稳，上小下大更稳。\n高：长方体要竖着放才高。\n②课堂作业本P42。\n③学习数字9 的书写，数学书P37。没过关的继续修改。\n★回家任务：\n①尝试搭地又稳又高，先说技巧，再操作。\n②说课作P42错题，将第2 题所有图案搭一搭、数一数。\n③读熟课作P43（只读不写）。\n④数学本上自主选练数字“8、9”。\n注：明天带30个大小一样的正方体。",
+        "明天又有连线，今晚在家再练习一下连线哦，明天别忘了带尺子[握手]"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/04_9.21数学反馈.pdf",
+          "name": "9.21数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-09-21 14:56:30",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgY1aJtPPrR1fWi61UedNqCw==",
+          "time": "2026-09-21 14:56:30",
+          "sender": "章旦旦",
+          "text": "[文件] 9.21数学反馈.pdf fileId: pGBa2Lm8aNyMmdgrSzEgZEwDWgN7R35y",
+          "resources": [
+            {
+              "path": "files/04_9.21数学反馈.pdf",
+              "name": "9.21数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-09-21 14:56:30",
+              "extracted": true
+            }
+          ]
+        },
+        {
+          "messageId": "msg6ovTYaM28DZPXo1imPdv2g==",
+          "time": "2026-09-21 15:20:58",
+          "sender": "章旦旦",
+          "text": "明天又有连线，今晚在家再练习一下连线哦，明天别忘了带尺子[握手]",
+          "resources": []
+        }
+      ]
+    }
+  ]
+}

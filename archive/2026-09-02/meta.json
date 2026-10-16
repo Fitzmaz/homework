@@ -1,0 +1,140 @@
+{
+  "date": "2026-09-02",
+  "collectedAt": "2026-09-23T11:13:14",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "今天下雨，在教室门口放学，家长进来接哦@家长",
+        "【作业反馈】\n《金色钱塘成长手册》，除作业记录板块无需填写外，其余所有板块都需要完整完成。昨天共有16位同学按要求高质量完成全部内容。其余孩子还处在适应阶段，也请家长多多留意，陪伴督促孩子，逐步养成认真完整完成作业的良好习惯。\n9.2语文\n1.背活动手册P14活动二，完成后家长涂🌟（有三颗🌟要涂）\n2.练写名字（写在“作业空间”，注意姿势）"
+      ],
+      "images": [],
+      "attachments": [],
+      "messages": [
+        {
+          "messageId": "msgQ+u20W03wlVhZIcVCru+LA==",
+          "time": "2026-09-02 15:39:20",
+          "sender": "沈佳敏",
+          "text": "今天下雨，在教室门口放学，家长进来接哦@家长 ",
+          "resources": []
+        },
+        {
+          "messageId": "msgi7K3CmteSnqgf5GjVLaOJw==",
+          "time": "2026-09-02 16:26:01",
+          "sender": "沈佳敏",
+          "text": "【作业反馈】\n《金色钱塘成长手册》，除作业记录板块无需填写外，其余所有板块都需要完整完成。昨天共有16位同学按要求高质量完成全部内容。其余孩子还处在适应阶段，也请家长多多留意，陪伴督促孩子，逐步养成认真完整完成作业的良好习惯。\n9.2语文\n1.背活动手册P14活动二，完成后家长涂🌟（有三颗🌟要涂）\n2.练写名字（写在“作业空间”，注意姿势）",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "[视频消息](mediaId=@lQbPKGOt6RBlBp8AALBr7mSA0xsmMgppmI-W2ZwA) fileName=video url: @lQbPKGOt6RBlBp8AALBr7mSA0xsmMgppmI-W2ZwA",
+        "（附件 附件.mp4，见 files/01_附件.mp4）",
+        "姓名贴要像这样子：贴在封面上，书皮里面。很多孩子姓名贴有问题。今晚回家再加固一下哦。用宽透明胶加固一层。",
+        "今天午睡有十几个小朋友睡着了[赞][赞][赞]，其他没睡着的小朋友也休息的很好。",
+        "（文件：9.2数学反馈.pdf）",
+        "（9.2数学反馈.pdf 提取）\n9 月 2 日数学反馈\n★数学课学习内容：\n1.在教室里认一认：\n通过观察、游戏，认识教室的前后左右和自己身体的“左右”。\n2.规范书写：数字“2”。（《数学书》P15）；\n“2”的书写要点：\n①上半格左边线中间偏上起笔（不碰线）写半圆（半圆要饱满）；\n②向左下方写斜竖（竖要直）\n③紧贴着下边线写横（横要平）\n“2”没得到 4☆的孩子可以继续修改。\n★回家任务：\n1.明天带七巧板，在封面和每块七巧板上贴好名字。（小朋友的七巧\n板容易掉在地上，避免拿错）；了解七巧板的特点（如有几块板？分\n别是哪些形状？）\n2.和爸爸妈妈说一说：\n①我们常用左手、右手做什么；我的左边有什么、我的右边有什么。\n②认一认“左”“右”两个字（左“工”右“口”）。\n3.看《数学书》p15，认一认“3”（自己试着找一找书写要点）"
+      ],
+      "images": [
+        "files/02_图片.jpg",
+        "files/03_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_附件.mp4",
+          "name": "附件.mp4",
+          "kind": "other",
+          "time": "2026-09-02 10:18:47"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-02 11:23:09"
+        },
+        {
+          "path": "files/03_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-02 11:23:09"
+        },
+        {
+          "path": "files/04_9.2数学反馈.pdf",
+          "name": "9.2数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-09-02 14:40:20",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgYw3oIB8VXr9ImgyyUYDPhg==",
+          "time": "2026-09-02 10:18:47",
+          "sender": "章旦旦",
+          "text": "[视频消息](mediaId=@lQbPKGOt6RBlBp8AALBr7mSA0xsmMgppmI-W2ZwA) fileName=video url: @lQbPKGOt6RBlBp8AALBr7mSA0xsmMgppmI-W2ZwA",
+          "resources": [
+            {
+              "path": "files/01_附件.mp4",
+              "name": "附件.mp4",
+              "kind": "other",
+              "time": "2026-09-02 10:18:47"
+            }
+          ]
+        },
+        {
+          "messageId": "msgcr9zdNufWwaF4ikp45T5sA==",
+          "time": "2026-09-02 11:23:09",
+          "sender": "章旦旦",
+          "text": "[图片消息](mediaId=$iwEcAqNqcGcDAQTRBE8F0QeABrB27eS2_P5Mgwppp1XQ1JYAB9IiSk9wCAAJomltCgAL0gAClzQ)",
+          "resources": [
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-02 11:23:09"
+            },
+            {
+              "path": "files/03_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-02 11:23:09"
+            }
+          ]
+        },
+        {
+          "messageId": "msgZyZcTzg/ufzRbarI34TIrQ==",
+          "time": "2026-09-02 11:23:40",
+          "sender": "章旦旦",
+          "text": "姓名贴要像这样子：贴在封面上，书皮里面。很多孩子姓名贴有问题。今晚回家再加固一下哦。用宽透明胶加固一层。",
+          "resources": []
+        },
+        {
+          "messageId": "msgKtcwLcE5oxH+Xgomq9SmtA==",
+          "time": "2026-09-02 13:12:16",
+          "sender": "章旦旦",
+          "text": "今天午睡有十几个小朋友睡着了[赞][赞][赞]，其他没睡着的小朋友也休息的很好。",
+          "resources": []
+        },
+        {
+          "messageId": "msgr/Ch0rNUOzISs0m/AlUHrw==",
+          "time": "2026-09-02 14:40:20",
+          "sender": "章旦旦",
+          "text": "[文件] 9.2数学反馈.pdf fileId: MyQA2dXW7ZzXMaGjc1bdmYO58zlwrZgb",
+          "resources": [
+            {
+              "path": "files/04_9.2数学反馈.pdf",
+              "name": "9.2数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-09-02 14:40:20",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "date": "2026-09-23",
+  "collectedAt": "2026-09-23T16:10:13",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "9.23  \n1.七彩星期三  \n2.明天有汇报演出，表演的裤子/裙子直接穿来学校，上衣穿校服，表演的上衣装在袋子里带来学校，中午再换。明天小朋友们统一穿**白色鞋子（没有白色穿浅色）**女孩子统一扎**马尾辫**。"
+      ],
+      "images": [],
+      "attachments": [],
+      "messages": [
+        {
+          "messageId": "msgT10XpOy3u8hcGczElxO6xg==",
+          "time": "2026-09-23 15:38:08",
+          "sender": "沈佳敏",
+          "text": "9.23  \n1.七彩星期三  \n2.明天有汇报演出，表演的裤子/裙子直接穿来学校，上衣穿校服，表演的上衣装在袋子里带来学校，中午再换。明天小朋友们统一穿**白色鞋子（没有白色穿浅色）**女孩子统一扎**马尾辫**。",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：9.23数学反馈.pdf）",
+        "（9.23数学反馈.pdf 提取）\n9 月 23日数学反馈\n★学习内容：\n①《数学书》p71做一做、p72练一练\n（上图能摆全 6种的学生很少，建议回家再有序地摆一摆。）\n②学习了数学绘本《过去的人们是怎样\n数数的呢？》知道了古代人们会用绳子、\n石头、树枝、身体计数，可以 1 个 1 个\n数，还可以5 个5个、10个10个数数。\n★回家任务：\n1. 《活动手册》第 20页，活动九\n2. 用 4个相同的长方体摆一摆《数学书》p71 第 3题（学习内容①图）\n3. 家长陪伴孩子一起清算 9月积分（参看下图），明天把存折带来评\n奖（存折一定要贴上姓名贴哦）。",
+        "雨棚下，快来接哦",
+        "值日生已放学"
+      ],
+      "images": [
+        "files/02_图片.jpg",
+        "files/03_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_9.23数学反馈.pdf",
+          "name": "9.23数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-09-23 15:24:41",
+          "extracted": true
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-23 15:51:49"
+        },
+        {
+          "path": "files/03_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-23 15:51:49"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgi7xvnusxE5oOhrNNGLgncw==",
+          "time": "2026-09-23 15:24:41",
+          "sender": "章旦旦",
+          "text": "[文件] 9.23数学反馈.pdf fileId: 4lgGw3P8vzPAgyOZuZg4p9B585daZ90D",
+          "resources": [
+            {
+              "path": "files/01_9.23数学反馈.pdf",
+              "name": "9.23数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-09-23 15:24:41",
+              "extracted": true
+            }
+          ]
+        },
+        {
+          "messageId": "msgl7dtJDgdfyPiO/hcXJnfNA==",
+          "time": "2026-09-23 15:51:49",
+          "sender": "章旦旦",
+          "text": "[图片消息](mediaId=$iwEcAqNqcGcDAQTRFlAF0RC8BrDdDFJutWlAIAqE7jQfJu0AB9IiSk9wCAAJomltCgEL0gA9tAU)",
+          "resources": [
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-23 15:51:49"
+            },
+            {
+              "path": "files/03_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-23 15:51:49"
+            }
+          ]
+        },
+        {
+          "messageId": "msgvfSJMxlNBwTP1koOWgxzNA==",
+          "time": "2026-09-23 15:51:54",
+          "sender": "章旦旦",
+          "text": "雨棚下，快来接哦",
+          "resources": []
+        },
+        {
+          "messageId": "msgxpGZiJcCcDE7nDO3a6cb7g==",
+          "time": "2026-09-23 16:04:42",
+          "sender": "章旦旦",
+          "text": "值日生已放学",
+          "resources": []
+        }
+      ]
+    }
+  ]
+}

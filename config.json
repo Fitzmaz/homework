@@ -1,0 +1,8 @@
+{
+  "group": "一年级7班",
+  "teachers": [
+    { "name": "沈佳敏", "sender_id": "DBfDYii4KdCzCrnErNFP3kqtHYQ6vJvhDD", "subject": "语文" },
+    { "name": "章旦旦", "sender_id": "DBfDYii4KdCzCz0oqXcyXGtiPl0Ha0OeiSYd", "subject": "数学" }
+  ],
+  "archive_dir": "./archive"
+}

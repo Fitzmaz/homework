@@ -1,0 +1,158 @@
+{
+  "date": "2026-09-22",
+  "collectedAt": "2026-09-23T10:52:51",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "【今日反馈】  \n今天我们学习了新笔画“竖勾”和“提”。竖勾要写得**笔直**，两头粗中间细；提画短促有力，**头平尾尖，有粗细变化**。回家后继续练写。9.21语文  \n1.练习笔画竖勾和提，写竖勾时可以顺便复习一下弯钩（**起笔位置和出钩位置在同一直线**），对比着写。  \n2.和大人共读一个故事，读完后简单讨论。准备明天课堂分享：最近读了什么书/故事，这本书/故事讲了什么内容？你的感受是什么？  \n**3.统计九月盖章个数，写在金色钱塘。**",
+        "报名课后服务的同学今天下发了一份申请书，两份协议书，家长填写好正反面信息，明天上交一份申请书、一份协议书[抱拳]",
+        "只需要四名志愿者哦，感谢大家的热心参与[比心][比心][比心]"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg",
+        "files/03_图片.jpg",
+        "files/04_图片.jpg",
+        "files/05_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-22 15:01:01"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-22 15:01:01"
+        },
+        {
+          "path": "files/03_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-22 15:01:01"
+        },
+        {
+          "path": "files/04_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-22 15:02:22"
+        },
+        {
+          "path": "files/05_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-22 15:02:22"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msg6TggCRNRMNutwy/CAllaQw==",
+          "time": "2026-09-22 15:01:01",
+          "sender": "沈佳敏",
+          "text": "【今日反馈】  \n今天我们学习了新笔画“竖勾”和“提”。竖勾要写得**笔直**，两头粗中间细；提画短促有力，**头平尾尖，有粗细变化**。回家后继续练写。[图片消息](mediaId=@lQDPJxEI4BB_X1HNBQDNA8Cw6jxz7QIg4_sKg43LTtUXAA)[图片消息](mediaId=@lQDPKd-3d8zBj1HNBQDNA8CwfSmtZVuLxqUKg43LTpedAA)9.21语文  \n1.练习笔画竖勾和提，写竖勾时可以顺便复习一下弯钩（**起笔位置和出钩位置在同一直线**），对比着写。  \n2.和大人共读一个故事，读完后简单讨论。准备明天课堂分享：最近读了什么书/故事，这本书/故事讲了什么内容？你的感受是什么？  \n**3.统计九月盖章个数，写在金色钱塘。**[图片消息](mediaId=@lQDPJxHQ9uVvAQHNA37NCj-wdOphcKy-Q8QKg5h034LuAA)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-22 15:01:01"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-22 15:01:01"
+            },
+            {
+              "path": "files/03_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-22 15:01:01"
+            }
+          ]
+        },
+        {
+          "messageId": "msg12RhZjbfn2pQFmpWf2X/Lg==",
+          "time": "2026-09-22 15:02:22",
+          "sender": "沈佳敏",
+          "text": "[图片消息](mediaId=$iwEdAqNqcGcDAQTRCfMF0QTIBrD0CKG_3ijmmgqDmU4Q-YYAB9IawSTJCAAJomltCgAL0gADRpQ)",
+          "resources": [
+            {
+              "path": "files/04_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-22 15:02:22"
+            },
+            {
+              "path": "files/05_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-22 15:02:22"
+            }
+          ]
+        },
+        {
+          "messageId": "msgVBJf3kVmH+LxIULgeWrGbw==",
+          "time": "2026-09-22 15:03:45",
+          "sender": "沈佳敏",
+          "text": "报名课后服务的同学今天下发了一份申请书，两份协议书，家长填写好正反面信息，明天上交一份申请书、一份协议书[抱拳]",
+          "resources": []
+        },
+        {
+          "messageId": "msg9tZa5SLDxpVXnqDRsIzq+A==",
+          "time": "2026-09-22 16:17:39",
+          "sender": "沈佳敏",
+          "text": "chains\ndingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Fpage%2Flink%3Furl%3Dhttps%253A%252F%252Fn.dingtalk.com%252Fdingding%252Fh5-group-note%252Fdetail%252Findex.html%253Fcid%253D76192041933%2526formCode%253DPROC-68CD9190-3BE5-4524-AA38-DC9F95806BB3-ding237a6e0498246a0924f2f5cc6abecb85%2526msgType%253Dreply%2526from%253Dstatistics%2526dd_darkmode%253Dtrue%26pc_slide%3Dtrue%26title%3D%E7%BE%A4%E6%8E%A5%E9%BE%99&mobileLink=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fh5-group-note%2Fdetail%2Findex.html%3Fcid%3D76192041933%26formCode%3DPROC-68CD9190-3BE5-4524-AA38-DC9F95806BB3-ding237a6e0498246a0924f2f5cc6abecb85%26msgType%3Dreply%26from%3Dstatistics%26dd_progress%3Dfalse%26dd_darkmode%3Dtrue%26dd_mini_app_id%3D992024102910214905%26target%3Dpanel%26from%3dstatistics\n[{\"text\":{\"zh_Hans\":\"本次九月成长汇报演出定于9月24日下午12:40开始。现需要招募4名家长志愿者。主要工作：帮忙整理孩子服饰、梳理女生的发型、拍照、录像。志愿者家长12：20到校，欢迎热心的家长接龙报名，感谢大家！\"},\"type\":\"TITLE\"},{\"text\":{\"zh_Hans\":\"沈佳敏老师发起，已有6人参加\"},\"type\":\"DESCRIPTION\"},{\"ranks\":[{\"icon\":\"@lALPGoU8dTwCWFVISA\",\"id\":\"chains\",\"title\":\" \"},{\"icon\":\"@lALPGo_k8SpNm-hISA\",\"avatar\":{\"nickname\":\"方伦铄\"},\"id\":\"a7ebe309-333b-4c41-85c2-e915705e6e12###报名\",\"title\":\"方伦铄 报名\"},{\"icon\":\"@lALPGoxXcoWPVvJISA\",\"avatar\":{\"nickname\":\"黄若水\"},\"id\":\"ea858fc5-0311-4051-bf8f-7e2fac924b5e###报名\",\"title\":\"黄若水 报名\"}],\"type\":\"RANK\"}]\n[\"chains_write\"]\n{\"color\":\"#FF9F00\",\"icon\":\"@lALPDetfRJ-6-xEwMA\",\"text\":{\"zh_Hans\":\"群接龙\"}}\n[{\"id\":\"chains_write\",\"text\":{\"zh_Hans\":\"立即接龙\"},\"type\":\"JUMP\",\"url\":\"dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Fpage%2Flink%3Furl%3Dhttps%253A%252F%252Fn.dingtalk.com%252Fdingding%252Fh5-group-note%252Fdetail%252Findex.html%253Fcid%253D76192041933%2526formCode%253DPROC-68CD9190-3BE5-4524-AA38-DC9F95806BB3-ding237a6e0498246a0924f2f5cc6abecb85%2526msgType%253Dreply%2526from%253Dstatistics%2526dd_darkmode%253Dtrue%26pc_slide%3Dtrue%26title%3D%E7%BE%A4%E6%8E%A5%E9%BE%99&mobileLink=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fh5-group-note%2Fdetail%2Findex.html%3Fcid%3D76192041933%26formCode%3DPROC-68CD9190-3BE5-4524-AA38-DC9F95806BB3-ding237a6e0498246a0924f2f5cc6abecb85%26msgType%3Dreply%26from%3Dstatistics%26dd_progress%3Dfalse%26dd_darkmode%3Dtrue%26dd_mini_app_id%3D992024102910214905%26target%3Dpanel\",\"status\":\"NORMAL\"}]",
+          "resources": []
+        },
+        {
+          "messageId": "msg4jYez/p6Aq2jkLN76EBlew==",
+          "time": "2026-09-22 16:30:22",
+          "sender": "沈佳敏",
+          "text": "只需要四名志愿者哦，感谢大家的热心参与[比心][比心][比心]",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：9.22数学反馈.pdf）",
+        "（9.22数学反馈.pdf 提取）\n9 月 22 日数学反馈\n★学习内容：\n①拼一拼，发现不同立体图形之间的关系。\n用 2、3、4、5 块小正方体拼一拼，拼出不规则立体图形、长方体和\n大正方体。\n有序思考（上下拼、左右拼、前后拼，一层、两次、三层等），尽可\n能考虑所有情况（仅方向不同的算同一种）。\n②会判断立体图形是由几个小方块搭成的，注意隐藏的基本图形，不\n要遗漏。\n③用小正方体搭大正方体，你用了多少块？\n④完成了课作本第 43 页。\n★回家任务：\n①把今天学习的图形，拼给家长看。（着重关注拼大正方体。）\n②说课作本第 43 页错题。\n提醒：明天带小正方体和 4 块相同长方体。"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/06_9.22数学反馈.pdf",
+          "name": "9.22数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-09-22 13:35:44",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgP7Q7/m/qiFXut52p3+eAfw==",
+          "time": "2026-09-22 13:35:44",
+          "sender": "章旦旦",
+          "text": "[文件] 9.22数学反馈.pdf fileId: ndMj49yWj2jaxBZpsbwAnzelW3pmz5aA",
+          "resources": [
+            {
+              "path": "files/06_9.22数学反馈.pdf",
+              "name": "9.22数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-09-22 13:35:44",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

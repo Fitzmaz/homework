@@ -1,0 +1,22 @@
+{
+  "date": "2026-09-05",
+  "collectedAt": "2026-09-23T11:13:36",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [],
+      "images": [],
+      "attachments": [],
+      "messages": []
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [],
+      "images": [],
+      "attachments": [],
+      "messages": []
+    }
+  ]
+}

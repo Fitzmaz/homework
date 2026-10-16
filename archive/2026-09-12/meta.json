@@ -1,0 +1,84 @@
+{
+  "date": "2026-09-12",
+  "collectedAt": "2026-09-23T11:14:13",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "家长好：九月底一年级要举行满月汇报演出，这是咱们班的表演服装，大家点击链接下单购买哦[抱拳]@家长",
+        "【淘宝】大促价保 https://e.tb.cn/h.8qgD2dIbSB2OTEN?tk=UQQZTiV7Wru CZ005 「国庆儿童合唱朗诵演出服幼儿园园服小学生班服短袖衬衫套装服装」\n点击链接直接打开 或者 淘宝搜索直接打开",
+        "可以的，鞋子统一穿白色，休闲鞋运动鞋都行"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-12 19:31:20"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-12 19:31:20"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgJ6/vUWicPORwB+VEsXqx1A==",
+          "time": "2026-09-12 19:30:51",
+          "sender": "沈佳敏",
+          "text": "家长好：九月底一年级要举行满月汇报演出，这是咱们班的表演服装，大家点击链接下单购买哦[抱拳]@家长 ",
+          "resources": []
+        },
+        {
+          "messageId": "msgJvS9aAwHfRPoyWpZO45fng==",
+          "time": "2026-09-12 19:31:08",
+          "sender": "沈佳敏",
+          "text": "【淘宝】大促价保 https://e.tb.cn/h.8qgD2dIbSB2OTEN?tk=UQQZTiV7Wru CZ005 「国庆儿童合唱朗诵演出服幼儿园园服小学生班服短袖衬衫套装服装」\n点击链接直接打开 或者 淘宝搜索直接打开",
+          "resources": []
+        },
+        {
+          "messageId": "msgYJkIYtk4RZ/GZAUF1V/OaQ==",
+          "time": "2026-09-12 19:31:20",
+          "sender": "沈佳敏",
+          "text": "[图片消息](mediaId=$iwEcAqNqcGcDAQTRBLYF0QW9BrDB3rT8h__jQwp29viU-6MAB9IawSTJCAAJomltCgAL0gACqbE)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-12 19:31:20"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-12 19:31:20"
+            }
+          ]
+        },
+        {
+          "messageId": "msgVDtOVpz7Vmd32HBLX0JR7Q==",
+          "time": "2026-09-12 20:18:14",
+          "sender": "沈佳敏",
+          "text": "可以的，鞋子统一穿白色，休闲鞋运动鞋都行",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [],
+      "images": [],
+      "attachments": [],
+      "messages": []
+    }
+  ]
+}

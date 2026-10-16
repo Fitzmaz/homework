@@ -1,0 +1,68 @@
+{
+  "date": "2026-09-19",
+  "collectedAt": "2026-09-23T11:14:45",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [],
+      "images": [],
+      "attachments": [],
+      "messages": []
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "明天带四个立体图形别忘了哦"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-19 20:44:39"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-09-19 20:44:39"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgRQ2X+lyGyMKc4BYwO6tnsA==",
+          "time": "2026-09-19 20:44:39",
+          "sender": "章旦旦",
+          "text": "[图片消息](mediaId=$iwEcAqNqcGcDAQTRAyAF0QGMBrAOASYg1KvY1wqACuJhaEUAB9IiSk9wCAAJomltCgAL0gAA6z8)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-19 20:44:39"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-09-19 20:44:39"
+            }
+          ]
+        },
+        {
+          "messageId": "msg+5oqTTjh4D6qivgG3FegSw==",
+          "time": "2026-09-19 20:44:43",
+          "sender": "章旦旦",
+          "text": "明天带四个立体图形别忘了哦",
+          "resources": []
+        }
+      ]
+    }
+  ]
+}
