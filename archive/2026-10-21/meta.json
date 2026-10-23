@@ -1,0 +1,99 @@
+{
+  "date": "2026-10-21",
+  "collectedAt": "2026-10-21T16:14:37",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "10.21  \n1.七彩星期三  \n2.准备重默"
+      ],
+      "images": [
+        "files/01_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-10-21 16:05:46"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgK+D/lVAfn7hgA/pHvMOsfA==",
+          "time": "2026-10-21 16:05:46",
+          "sender": "沈佳敏",
+          "text": "10.21  \n1.七彩星期三  \n2.准备重默[图片消息](mediaId=@lQDPJxrfRABUW_HNA47NBLyw7a5czteyKvQKqP3TMhVlAA)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-10-21 16:05:46"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：10.21数学反馈.pdf）",
+        "（10.21数学反馈.pdf 提取）\n10 月 21 日数学反馈\n★学习内容：\n①复习6~9的分与合\n②完成《数学书》p42、43、《课作》p18、19\n分清楚“几”和“第几”\n小于号连接表示“从小到大”，大于号连接表示“从大到小”\n如从小到大：先找到最小的数，写好后打钩或划去；再从剩下的\n数中找到最小的数……\n先填中间两个□：思考3 可以分成□和□，再填左右两个□\n★回家任务：\n①说《课作》p18、19错题。②口答《口算》p10，每列分开计时。\n③读“一年级数学常用字词”（这份就是国庆作业1）\n提醒：以后作业本一般情况不再读题，有困难的孩子提前一天在家读一遍。",
+        "（文件：一年级数学常用字词.pdf）",
+        "（一年级数学常用字词.pdf 提取）\n一年级数学常用字词认读\n班级： 姓名： 学号："
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/02_10.21数学反馈.pdf",
+          "name": "10.21数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-10-21 15:33:50",
+          "extracted": true
+        },
+        {
+          "path": "files/03_一年级数学常用字词.pdf",
+          "name": "一年级数学常用字词.pdf",
+          "kind": "pdf",
+          "time": "2026-10-21 15:33:52",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgLZ3hamIXakkq/rf7WJ1uVg==",
+          "time": "2026-10-21 15:33:50",
+          "sender": "章旦旦",
+          "text": "[文件] 10.21数学反馈.pdf fileId: 0eMKjyp81Y4DKP5nCZlb4kQr8xAZB1Gv",
+          "resources": [
+            {
+              "path": "files/02_10.21数学反馈.pdf",
+              "name": "10.21数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-10-21 15:33:50",
+              "extracted": true
+            }
+          ]
+        },
+        {
+          "messageId": "msgVh8Bi9aeqMH5CzNKU6/h5Q==",
+          "time": "2026-10-21 15:33:52",
+          "sender": "章旦旦",
+          "text": "[文件] 一年级数学常用字词.pdf fileId: 1R7q3QmWeY2X0BkvCKR5NR7PWxkXOEP2",
+          "resources": [
+            {
+              "path": "files/03_一年级数学常用字词.pdf",
+              "name": "一年级数学常用字词.pdf",
+              "kind": "pdf",
+              "time": "2026-10-21 15:33:52",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

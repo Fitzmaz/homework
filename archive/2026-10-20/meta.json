@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-20",
+  "collectedAt": "2026-10-20T15:42:28",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "【10.20反馈】今天我们学习了翘舌音zhi chi shi ri ，部分孩子发音困难，平翘舌音不分，回家后多拼读。  \n10.20语文  \n1.读摘星本P8  \n2.准备默写"
+      ],
+      "images": [
+        "files/01_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-10-20 15:33:26"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgz86LvB4ni+kgDHIx5Iodcw==",
+          "time": "2026-10-20 15:33:26",
+          "sender": "沈佳敏",
+          "text": "【10.20反馈】今天我们学习了翘舌音zhi chi shi ri ，部分孩子发音困难，平翘舌音不分，回家后多拼读。  \n10.20语文  \n1.读摘星本P8  \n2.准备默写[图片消息](mediaId=@lQDPKHH2_QysFCnNBQ_NA_KwEYZxPoQvG-gKp6zbsC98AA)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-10-20 15:33:26"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：10.20数学反馈.pdf）",
+        "（10.20数学反馈.pdf 提取）\n10 月20 日数学反馈\n★学习内容：8、9 的分与合\n分小方块，探究 8、9 的分与合，发现规律，除了有序分，还可\n以成对分。\n①有序分 ②成对分\n★回家任务：\n①熟读6、7、8、9 的分与合（以上两种方法都要会说）\n②说《课作本》P17 的错题。\n③口答《口算大闯关》P9，并分列计时。"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/02_10.20数学反馈.pdf",
+          "name": "10.20数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-10-20 15:31:20",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgrf2BVkvsqtLt3diRExUBqw==",
+          "time": "2026-10-20 15:31:20",
+          "sender": "章旦旦",
+          "text": "[文件] 10.20数学反馈.pdf fileId: DnRL6jAJMP7EwybeiAr0ME40VyMoPYe1",
+          "resources": [
+            {
+              "path": "files/02_10.20数学反馈.pdf",
+              "name": "10.20数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-10-20 15:31:20",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
