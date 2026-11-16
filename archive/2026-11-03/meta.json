@@ -1,0 +1,249 @@
+{
+  "date": "2026-11-03",
+  "collectedAt": "2026-11-03T17:01:04",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "参加语文课后服务的同学，记得带上写字半小时[抱拳]",
+        "各位家长:因天气原因，明天秋游取消。具体秋游时间待定[抱拳][抱拳]",
+        "11.3语文  \n1.认读P56八个二会字，组两个词2.熟背拼音表，准备明天到校默写3.自主练写个、去"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg",
+        "files/03_图片.jpg",
+        "files/04_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-03 14:44:11"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-03 14:44:11"
+        },
+        {
+          "path": "files/03_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-03 14:44:11"
+        },
+        {
+          "path": "files/04_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-03 14:44:11"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgBi0AuNm4zfQ2BaV5/Q3hlQ==",
+          "time": "2026-11-03 06:18:02",
+          "sender": "沈佳敏",
+          "text": "参加语文课后服务的同学，记得带上写字半小时[抱拳]",
+          "resources": []
+        },
+        {
+          "messageId": "msgAaUfouG6VFuCoieuFlBwLQ==",
+          "time": "2026-11-03 13:13:15",
+          "sender": "沈佳敏",
+          "text": "各位家长:因天气原因，明天秋游取消。具体秋游时间待定[抱拳][抱拳]",
+          "resources": []
+        },
+        {
+          "messageId": "msgxcrxA3BY+1EYetANVuu3jw==",
+          "time": "2026-11-03 14:44:11",
+          "sender": "沈佳敏",
+          "text": "11.3语文  \n1.认读P56八个二会字，组两个词[图片消息](mediaId=@lQDPJxF2A84FCD3MpM0DdLByMAHtTyLOUAq5of41cE8A)2.熟背拼音表，准备明天到校默写[图片消息](mediaId=@lQDPJxgKZfnFcb3NArrNBVmwV7YI3pn8YtkKuaJsx5y9AA)[图片消息](mediaId=@lQDPJwsH1F4_er3NDanNCj-wudL0HuYoLFIKuaJ06s-AAA)3.自主练写个、去[图片消息](mediaId=@lQDPKH137rnm3l3NAyXNBaGwzwWoWzV4nqIKuaM2d7YcAA)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-03 14:44:11"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-03 14:44:11"
+            },
+            {
+              "path": "files/03_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-03 14:44:11"
+            },
+            {
+              "path": "files/04_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-03 14:44:11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "恭喜以上小朋友年级“数字书写比赛”获奖，获得校级奖状+七彩阳光卡（勤学卡）。其他没获奖的小朋友也不要气馁，我们本月中要进行年级口算比赛，大家好好准备哦。",
+        "（文件：11.3数学反馈.pdf）",
+        "（11.3数学反馈.pdf 提取）\n11 月 3 日数学反馈\n★学习内容：10 的加减法\n▲完成了《数学书》P56-57，《课作本》P30、31。\n▲能够运用 10 的组成准确、熟练地计算 10 的加减法。\n▲从一图四式到一图三式，知道两道加法算式都表示把两部分合起来，\n只是交换了加数的位置，结果相同，意思也没有变，所以只写一道加\n法即可。\n★回家任务：\n1. 口答《口算大闯关》P18，并分列计时；\n2.读《课作本》P32，不认识的字多读几遍；\n3.制作 10 的口算卡片，用口算卡片练习口算。",
+        "门口接哦"
+      ],
+      "images": [
+        "files/05_图片.jpg",
+        "files/06_图片.jpg",
+        "files/07_图片.jpg",
+        "files/08_图片.jpg",
+        "files/10_图片.jpg",
+        "files/11_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/05_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-03 09:04:27"
+        },
+        {
+          "path": "files/06_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-03 09:04:27"
+        },
+        {
+          "path": "files/07_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-03 09:04:37"
+        },
+        {
+          "path": "files/08_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-03 09:04:37"
+        },
+        {
+          "path": "files/09_11.3数学反馈.pdf",
+          "name": "11.3数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-11-03 15:27:21",
+          "extracted": true
+        },
+        {
+          "path": "files/10_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-03 15:31:13"
+        },
+        {
+          "path": "files/11_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-03 15:31:13"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgmgnpZfLT/++aYI2dEnHq1g==",
+          "time": "2026-11-03 09:04:27",
+          "sender": "章旦旦",
+          "text": "[图片消息](mediaId=$iwEcAqNqcGcDAQTRFlAF0RC8BrDsF5LQGxpUtwq5WiCEMcQAB9IiSk9wCAAJomltCgEL0gA2ipY)",
+          "resources": [
+            {
+              "path": "files/05_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-03 09:04:27"
+            },
+            {
+              "path": "files/06_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-03 09:04:27"
+            }
+          ]
+        },
+        {
+          "messageId": "msgci9Z/hNg4CMQMlxXUNKZqg==",
+          "time": "2026-11-03 09:04:37",
+          "sender": "章旦旦",
+          "text": "[图片消息](mediaId=$iwEcAqNqcGcDAQTRFlAF0RC8BrCTYzyKzAfugwq5Wiq-QJwAB9IiSk9wCAAJomltCgEL0gA2vbg)",
+          "resources": [
+            {
+              "path": "files/07_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-03 09:04:37"
+            },
+            {
+              "path": "files/08_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-03 09:04:37"
+            }
+          ]
+        },
+        {
+          "messageId": "msgiVgPrSheU4MbV40oV4kYvQ==",
+          "time": "2026-11-03 09:06:15",
+          "sender": "章旦旦",
+          "text": "恭喜以上小朋友年级“数字书写比赛”获奖，获得校级奖状+七彩阳光卡（勤学卡）。其他没获奖的小朋友也不要气馁，我们本月中要进行年级口算比赛，大家好好准备哦。",
+          "resources": []
+        },
+        {
+          "messageId": "msg+HwanHx3KctBuCg1jH8/hg==",
+          "time": "2026-11-03 15:27:21",
+          "sender": "章旦旦",
+          "text": "[文件] 11.3数学反馈.pdf fileId: ZQYprEoWoOw0qyRdfXenG37jW1waOeDk",
+          "resources": [
+            {
+              "path": "files/09_11.3数学反馈.pdf",
+              "name": "11.3数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-11-03 15:27:21",
+              "extracted": true
+            }
+          ]
+        },
+        {
+          "messageId": "msgPBcuvX327drRYhvWg0HakA==",
+          "time": "2026-11-03 15:31:13",
+          "sender": "章旦旦",
+          "text": "[图片消息](mediaId=$iwEcAqNqcGcDAQTRBLYF0QOIBrASjln6nSMcLQq5sq-O8uIAB9IiSk9wCAAJomltCgAL0gADKKU)",
+          "resources": [
+            {
+              "path": "files/10_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-03 15:31:13"
+            },
+            {
+              "path": "files/11_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-03 15:31:13"
+            }
+          ]
+        },
+        {
+          "messageId": "msgaZAKrDDEJ9E6XR7IHf8OOA==",
+          "time": "2026-11-03 15:31:17",
+          "sender": "章旦旦",
+          "text": "门口接哦",
+          "resources": []
+        }
+      ]
+    }
+  ]
+}

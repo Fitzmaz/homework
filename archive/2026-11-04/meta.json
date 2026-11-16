@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-04",
+  "collectedAt": "2026-11-05T13:07:18",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "家长好！学校第六届“彩虹塘”小主播大赛正式启动，鼓励有朗诵、主持等特长的孩子们积极参与，家长私信我报名，截止本周五16:00@家长",
+        "11.4语文  \n1.七彩星期三  \n2.部分同学准备重默"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg",
+        "files/03_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-04 12:25:47"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-04 12:25:47"
+        },
+        {
+          "path": "files/03_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-04 14:02:51"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msg29CAfjZTzphwwDFKpasHtA==",
+          "time": "2026-11-04 12:25:47",
+          "sender": "沈佳敏",
+          "text": "[图片消息](mediaId=$iwEcAqNqcGcDAQTRBJsF0QXYBrBc51Iexhw9ggq60dVnnJoAB9IawSTJCAAJomltCgAL0gADmXk)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-04 12:25:47"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-04 12:25:47"
+            }
+          ]
+        },
+        {
+          "messageId": "msgS1BN+4SovagU3Sps8Xw8pw==",
+          "time": "2026-11-04 12:27:36",
+          "sender": "沈佳敏",
+          "text": "家长好！学校第六届“彩虹塘”小主播大赛正式启动，鼓励有朗诵、主持等特长的孩子们积极参与，家长私信我报名，截止本周五16:00@家长 ",
+          "resources": []
+        },
+        {
+          "messageId": "msgivt6nJM1u8D9fRzjhGZipQ==",
+          "time": "2026-11-04 14:02:51",
+          "sender": "沈佳敏",
+          "text": "11.4语文  \n1.七彩星期三  \n2.部分同学准备重默[图片消息](mediaId=@lQDPJxh3icxA7dXNA4jNBLawsW_2E-MPg58Kuuf02h4bAA)",
+          "resources": [
+            {
+              "path": "files/03_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-04 14:02:51"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：11.4数学反馈.pdf）",
+        "（11.4数学反馈.pdf 提取）\n11 月 4 日数学反馈\n★学习内容：10 的加减法练习课\n①进一步练习巩固 10 的加减法。\n②完成了数学书第 57、58 页，《课堂作业本》第 32 页\n典型错题：《课作》第 5 大题第（4）小题：把苹果树上的苹果数量和苹果树的序号搞混。\n第（4）小题要填的是序号，用标数和连线的方法可以帮助思考。\n★回家任务：\n1. 口答《口算》P19，计时。\n2. 准备“口算比赛”（计时 5 分钟，一般 90 题左右才有可能获奖哦。）\n3. 说《课作》P 31、32 错题 ，数学书 P58 第 8、9 题。\n参考：\n加法：原来有 3 只小鸟，飞来了 7 只小鸟，一共有几只小鸟？算式是 7+3=10（只）\n减法：原来有 10 颗糖，吃掉了 4 颗，还剩几颗？算式是 10-4=6（颗）"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/04_11.4数学反馈.pdf",
+          "name": "11.4数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-11-04 15:12:23",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgLG2uYRHr94zR00MjeyS84A==",
+          "time": "2026-11-04 15:12:23",
+          "sender": "章旦旦",
+          "text": "[文件] 11.4数学反馈.pdf fileId: Exel2BLV5pPND1E3c7x9vx5KWgk9rpMq",
+          "resources": [
+            {
+              "path": "files/04_11.4数学反馈.pdf",
+              "name": "11.4数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-11-04 15:12:23",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "date": "2026-11-10",
+  "collectedAt": "2026-11-10T18:27:49",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "11.10\n1.七彩星期三（提前到今天做）",
+        "孩子们的第一次秋游圆满结束，感谢志愿者家长的热心参与，陪伴孩子们度过了欢乐的一天。@朱其凝家长(家长) @张晏兮家长(家长) @韩兴楷家长(家长) @禤可心家长(家长) @瞿沐芸家长(家长) @吴睿家长(家长) 秋游照片已上传群文件夹，家长自取。[比心][比心][比心]",
+        "[分享] 拼音小闯关 · 一年级拼读检测 https://a9f7815240396c5a7.app.workbuddy.host/?sharecode=OJVIHNAX3S https://a9f7815240396c5a7.app.workbuddy.host/?sharecode=OJVIHNAX3S url: https://a9f7815240396c5a7.app.workbuddy.host/?sharecode=OJVIHNAX3S",
+        "拼音闯关已经有三分之一的小朋友过关了，其余孩子要继续坚持练习，争取早日过关[加油干]",
+        "明天开始轮到咱们班家长护学岗，建议大家在手机上设置日程提醒，以防忘记，辛苦大家[比心]"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg",
+        "files/03_图片.jpg",
+        "files/04_图片.png",
+        "files/05_图片.png"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-10 09:50:56"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-10 09:50:56"
+        },
+        {
+          "path": "files/03_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-10 17:26:19"
+        },
+        {
+          "path": "files/04_图片.png",
+          "name": "图片.png",
+          "kind": "image",
+          "time": "2026-11-10 17:53:06"
+        },
+        {
+          "path": "files/05_图片.png",
+          "name": "图片.png",
+          "kind": "image",
+          "time": "2026-11-10 17:53:06"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgItbo6fBjoYsd3eZSOPnrmQ==",
+          "time": "2026-11-10 09:50:56",
+          "sender": "沈佳敏",
+          "text": "[图片消息](mediaId=$iwEdAqNqcGcDAQTRFlAF0RC8BrA6Sd13JMn7UQrCZ-xaFKYAB9IawSTJCAAJomltCgEL0gBPMbg)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-10 09:50:56"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-10 09:50:56"
+            }
+          ]
+        },
+        {
+          "messageId": "msgEy6pWcXJbjAv1xaKDQfB+g==",
+          "time": "2026-11-10 16:06:47",
+          "sender": "沈佳敏",
+          "text": "11.10\n1.七彩星期三（提前到今天做）",
+          "resources": []
+        },
+        {
+          "messageId": "msgirx/lZtlHC35pA7oU5Fr1A==",
+          "time": "2026-11-10 17:26:19",
+          "sender": "沈佳敏",
+          "text": "孩子们的第一次秋游圆满结束，感谢志愿者家长的热心参与，陪伴孩子们度过了欢乐的一天。@朱其凝家长(家长) @张晏兮家长(家长) @韩兴楷家长(家长) @禤可心家长(家长) @瞿沐芸家长(家长) @吴睿家长(家长) 秋游照片已上传群文件夹，家长自取。[比心][比心][比心][图片消息](mediaId=@lQDPKGoU0etSQCnNATbNAu6wRXLzIYqs6AQKwtAnxpJOAA)",
+          "resources": [
+            {
+              "path": "files/03_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-10 17:26:19"
+            }
+          ]
+        },
+        {
+          "messageId": "msgllZixQ+FQlIPwAOozm7DDg==",
+          "time": "2026-11-10 17:28:46",
+          "sender": "沈佳敏",
+          "text": "[分享] 拼音小闯关 · 一年级拼读检测 https://a9f7815240396c5a7.app.workbuddy.host/?sharecode=OJVIHNAX3S https://a9f7815240396c5a7.app.workbuddy.host/?sharecode=OJVIHNAX3S url: https://a9f7815240396c5a7.app.workbuddy.host/?sharecode=OJVIHNAX3S",
+          "resources": []
+        },
+        {
+          "messageId": "msgwh4r1HsNHGCJRCEXk2PhHQ==",
+          "time": "2026-11-10 17:28:46",
+          "sender": "沈佳敏",
+          "text": "拼音闯关已经有三分之一的小朋友过关了，其余孩子要继续坚持练习，争取早日过关[加油干]",
+          "resources": []
+        },
+        {
+          "messageId": "msgS5yD8ImkhqoNEHtuTQqVFA==",
+          "time": "2026-11-10 17:53:06",
+          "sender": "沈佳敏",
+          "text": "[图片消息](mediaId=$iwEcAqNwbmcDAQTRBisF0QN8BrClKdvKnSKqbwq8TTvDqVkAB9IawSTJCAAJomltCgAL0gABsIg)",
+          "resources": [
+            {
+              "path": "files/04_图片.png",
+              "name": "图片.png",
+              "kind": "image",
+              "time": "2026-11-10 17:53:06"
+            },
+            {
+              "path": "files/05_图片.png",
+              "name": "图片.png",
+              "kind": "image",
+              "time": "2026-11-10 17:53:06"
+            }
+          ]
+        },
+        {
+          "messageId": "msg/lpKadUV8PNUh14x1W3NGA==",
+          "time": "2026-11-10 17:53:06",
+          "sender": "沈佳敏",
+          "text": "明天开始轮到咱们班家长护学岗，建议大家在手机上设置日程提醒，以防忘记，辛苦大家[比心]",
+          "resources": [
+            {
+              "path": "files/04_图片.png",
+              "name": "图片.png",
+              "kind": "image",
+              "time": "2026-11-10 17:53:06"
+            },
+            {
+              "path": "files/05_图片.png",
+              "name": "图片.png",
+              "kind": "image",
+              "time": "2026-11-10 17:53:06"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "昨天作业里的这页表格别忘记填哦"
+      ],
+      "images": [
+        "files/06_图片.jpg",
+        "files/07_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/06_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-10 16:25:49"
+        },
+        {
+          "path": "files/07_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-10 16:25:49"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgXIk5dDnvEv0+d/IHfEDQTA==",
+          "time": "2026-11-10 16:25:49",
+          "sender": "章旦旦",
+          "text": "[图片消息](mediaId=$iwEdAqNqcGcDAQTRBE8F0QeABrDQyxFQa42IBgrCwk8lKpYAB9IiSk9wCAAJomltCgAL0gAGeBI)",
+          "resources": [
+            {
+              "path": "files/06_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-10 16:25:49"
+            },
+            {
+              "path": "files/07_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-10 16:25:49"
+            }
+          ]
+        },
+        {
+          "messageId": "msg7LXpQevmYqarMbwgsWYtZw==",
+          "time": "2026-11-10 16:25:55",
+          "sender": "章旦旦",
+          "text": "昨天作业里的这页表格别忘记填哦",
+          "resources": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "date": "2026-11-12",
+  "collectedAt": "2026-11-12T15:56:31",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "11.12\n1.查收周练，错误多的小朋友建议周末重新打印一张再做一遍。\n2.准备三单元注音",
+        "（文件：一年级上册语文小练习（四）.pdf）",
+        "（一年级上册语文小练习（四）.pdf 提取）\n一年级上册语文小练习（四）     \n班级：         姓名：               学号：        \n1. \n2. \n3.\n4. \n5."
+      ],
+      "images": [
+        "files/02_图片.jpg",
+        "files/03_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_一年级上册语文小练习（四）.pdf",
+          "name": "一年级上册语文小练习（四）.pdf",
+          "kind": "pdf",
+          "time": "2026-11-12 15:51:55",
+          "extracted": true
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-12 15:52:43"
+        },
+        {
+          "path": "files/03_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-12 15:52:43"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgx1Yf1Wr3as17ZAYDuwC3BA==",
+          "time": "2026-11-12 15:51:30",
+          "sender": "沈佳敏",
+          "text": "11.12\n1.查收周练，错误多的小朋友建议周末重新打印一张再做一遍。\n2.准备三单元注音",
+          "resources": []
+        },
+        {
+          "messageId": "msg3E6CCc22t//V+oMFJWrtCw==",
+          "time": "2026-11-12 15:51:55",
+          "sender": "沈佳敏",
+          "text": "[文件] 一年级上册语文小练习（四）.pdf fileId: pGBa2Lm8aNyMmdgrSRLOB3vXWgN7R35y",
+          "resources": [
+            {
+              "path": "files/01_一年级上册语文小练习（四）.pdf",
+              "name": "一年级上册语文小练习（四）.pdf",
+              "kind": "pdf",
+              "time": "2026-11-12 15:51:55",
+              "extracted": true
+            }
+          ]
+        },
+        {
+          "messageId": "msgXlEiN4wl93vImUzYkteDpw==",
+          "time": "2026-11-12 15:52:43",
+          "sender": "沈佳敏",
+          "text": "[图片消息](mediaId=$iwEdAqNqcGcDAQTRA4gF0QLCBrAU2FcAhTYeKwrFTeoWRTgAB9IawSTJCAAJomltCgAL0gABnzQ)",
+          "resources": [
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-12 15:52:43"
+            },
+            {
+              "path": "files/03_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-12 15:52:43"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：11.12数学反馈.pdf）",
+        "（11.12数学反馈.pdf 提取）\n11 月 12 日数学反馈\n★学习内容：练一练\n①《课本》P65-66\n说清楚数学信息和数学问题\n②拓展与提高\n★回家任务：\n1.口答《口算》p22，并计时。\n2.说错题：《课作》P39；读题《课作》P40。\n用两种去掉的符号区分 左中右三部分中间要空开\n一段距离"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/04_11.12数学反馈.pdf",
+          "name": "11.12数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-11-12 13:06:12",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msg9oo/aSfKVnA/iXOxrfEGpg==",
+          "time": "2026-11-12 13:06:12",
+          "sender": "章旦旦",
+          "text": "[文件] 11.12数学反馈.pdf fileId: QBnd5ExVEyqG0XzKHapm1MxMVyeZqMmz",
+          "resources": [
+            {
+              "path": "files/04_11.12数学反馈.pdf",
+              "name": "11.12数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-11-12 13:06:12",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

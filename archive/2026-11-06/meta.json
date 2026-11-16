@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-06",
+  "collectedAt": "2026-11-06T16:34:02",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "11.6语文  \n1.查收三单元练习、周末练习，错误多的孩子建议打印重做一次。  \n2.准备一二单元注音练习（电子版家里打印练习，周一学校会下发练习纸）",
+        "（文件：一上语文生字注音练习.pdf）",
+        "（一上语文生字注音练习.pdf 提取）\n生\n字\n注\n音\n班级\n姓名\n学号\n杭州市钱塘实验小学一年级上册配套练习\n2026秋季新版一年级上册语文生字注音练习\n班级 姓名 成绩\n第一单元识字\n天 地 人 你 我 他 一 二\n三 四 五 上 下 口 耳 目\n手 足 站 坐 日 月 山 川\n水 火 田 禾 六 七 八 九\n十\n第二单元汉语拼音\n爸 妈 大 马 路 土 本 学\n校 班 级 姓 名 王\n第三单元汉语拼音\n哥 弟 画 花 打 棋 积 木\n字 词 句 子 扫 桌 纸 读\n书 鱼 鸭 乌 鸦 午 语 文\n数 美 术 写 会\n第四单元汉语拼音\n白 菜 西 瓜 果 小 桥 流\n柳 梅 开 夜 色 云 草 原\n冰 自 行 车 晚 昨 今 明\n个 这 去 年\n第五单元阅读\n秋 气 了 树 叶 片 从 来\n飞 江 南 可 采 莲 戏 间\n东 北 的 家 鸡 竹 牙 用\n几 步 没 参 加 鸟 说 是\n春 青 蛙 夏 着 皮 地 就\n冬 男 女 关 正 反 先 后\n内 外\n第六单元识字\n对 歌 雨 雪 风 虫 清 绿\n桃 红 力 尖 尘 众 双 林\n森 不 条 心 金 包 尺 作\n业 笔 刀 宝 贝 少 课 早\n升 国 旗 中 们 声 起 多\n么 向 立 老 师 工 厂 医\n院 生 门 卫\n第七单元阅读\n船 儿 两 头 在 里 看 见\n闪 影 前 常 黑 狗 左 右\n它 好 朋 友 件 有 和 做\n也 办 到 又 才 能 爷 奶\n叔 姐 妹\n第八单元阅读\n比 尾 巴 谁 长 短 把 伞\n兔 最 公 喝 只 处 找 着\n许 石 出 法 放 进 高 点\n数 彩 半 空 问 回 答 方\n久 更 长 牛 羊 元 拼 音",
+        "[文件夹] 三单元练习、周末练习电子版"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg",
+        "files/03_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-06 13:24:46"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-06 13:24:46"
+        },
+        {
+          "path": "files/03_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-06 13:24:46"
+        },
+        {
+          "path": "files/04_一上语文生字注音练习.pdf",
+          "name": "一上语文生字注音练习.pdf",
+          "kind": "pdf",
+          "time": "2026-11-06 13:26:25",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgler2swXAvIJGy1w8O9hMqw==",
+          "time": "2026-11-06 13:24:46",
+          "sender": "沈佳敏",
+          "text": "11.6语文  \n1.查收三单元练习、周末练习，错误多的孩子建议打印重做一次。  \n2.准备一二单元注音练习（电子版家里打印练习，周一学校会下发练习纸）[图片消息](mediaId=@lQDPKduzvSIOjzXNAtrNAqmw45DHp4SwAS8KvXJi7TADAA)[图片消息](mediaId=@lQDPJwG48_NpnzXNBQDNAeGwwx0i__Q7b7UKvXJi7TADAg)[图片消息](mediaId=@lQDPJw_u7oaDnzXNBQDNAeGwnKmI7dZWMC4KvXJi7TADAQ)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-06 13:24:46"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-06 13:24:46"
+            },
+            {
+              "path": "files/03_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-06 13:24:46"
+            }
+          ]
+        },
+        {
+          "messageId": "msgR9FGMkirVkdlCo8kW5JzzA==",
+          "time": "2026-11-06 13:26:25",
+          "sender": "沈佳敏",
+          "text": "[文件] 一上语文生字注音练习.pdf fileId: nYMoO1rWx62AjywdTR6LYkAkJ47Z3je9",
+          "resources": [
+            {
+              "path": "files/04_一上语文生字注音练习.pdf",
+              "name": "一上语文生字注音练习.pdf",
+              "kind": "pdf",
+              "time": "2026-11-06 13:26:25",
+              "extracted": true
+            }
+          ]
+        },
+        {
+          "messageId": "msg2/7UzVHcyZdTOgHVvDgexQ==",
+          "time": "2026-11-06 13:27:10",
+          "sender": "沈佳敏",
+          "text": "[文件夹] 三单元练习、周末练习电子版",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：11.6数学反馈.pdf）",
+        "（11.6数学反馈.pdf 提取）\n11月 6 日数学反馈\n★课堂内容：加减混合\n①能看懂图片的意思，通过朝向辨别来与去。\n②将两幅图串联成一个故事，并列出加减混合算式4+3-2，说一说算\n式的含义。\n▲完成了《课堂作业本》第34页。\n★回家任务：\n1.选练：数学加油包\n2.口答口算纸2 遍。（周一带没写过的纸来校写。如果家里想练，群\n里有电子稿。）\n3.说错题：《课作》P34；读题:《课作》P36。\n原来，先飞来了 ，又飞走了 2 只现在有几只天\n鹅？",
+        "（文件：5分钟口算练习（1）.xlsx）",
+        "（附件 5分钟口算练习（1）.xlsx，见 files/06_5分钟口算练习（1）.xlsx）",
+        "（文件：选练·数学加油包（11.6）.pdf）",
+        "（选练·数学加油包（11.6）.pdf 提取）\n选练·数学加油包（11.06）\n班级： 姓名： 学号：\n1.算一算。\n7-□=2 □+3=4+6 □-1＜7+2 □-4＜1+□\n□-3=6 9-0=9+□ 1+5＜□+3 7+□＞□+8\n8+□=10 4+□=10-1 7+□＞4+5 □+1＜□-3\n2.看图写算式。\n3.想一想，填一填。\n(1)▲+▲+▲=9,★+★+★=6,★+▲+○=10,▲=( )★=( )○=( )\n(2)新春佳节，小海写了8幅“福”字送给朋友们，每人2幅，最多能\n送（ ）个朋友。\n(3)观察下图，把4根短绳连在了一起，打了（ ）个结。\n照这样，把9根短绳连在一起，要打（ ）个结。\n(4)10只小鸡排成一行，小鸡吉吉前面有4只鸡，它后面有( )只鸡。",
+        "雨棚下，快来接"
+      ],
+      "images": [
+        "files/08_图片.jpg",
+        "files/09_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/05_11.6数学反馈.pdf",
+          "name": "11.6数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-11-06 15:26:16",
+          "extracted": true
+        },
+        {
+          "path": "files/06_5分钟口算练习（1）.xlsx",
+          "name": "5分钟口算练习（1）.xlsx",
+          "kind": "other",
+          "time": "2026-11-06 15:26:22"
+        },
+        {
+          "path": "files/07_选练·数学加油包（11.6）.pdf",
+          "name": "选练·数学加油包（11.6）.pdf",
+          "kind": "pdf",
+          "time": "2026-11-06 15:26:29",
+          "extracted": true
+        },
+        {
+          "path": "files/08_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-06 15:32:40"
+        },
+        {
+          "path": "files/09_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-06 15:32:40"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msg6ZLbStMsjv2EsKeeIzv0tA==",
+          "time": "2026-11-06 15:26:16",
+          "sender": "章旦旦",
+          "text": "[文件] 11.6数学反馈.pdf fileId: 7dx2rn0JboAjn5MecbdnpRRK8MGjLRb3",
+          "resources": [
+            {
+              "path": "files/05_11.6数学反馈.pdf",
+              "name": "11.6数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-11-06 15:26:16",
+              "extracted": true
+            }
+          ]
+        },
+        {
+          "messageId": "msgpr8b5HzPJCorwopess2hjQ==",
+          "time": "2026-11-06 15:26:22",
+          "sender": "章旦旦",
+          "text": "[文件] 5分钟口算练习（1）.xlsx fileId: b9Y4gmKWradA4yY0HrZbwwpY8GXn6lpz",
+          "resources": [
+            {
+              "path": "files/06_5分钟口算练习（1）.xlsx",
+              "name": "5分钟口算练习（1）.xlsx",
+              "kind": "other",
+              "time": "2026-11-06 15:26:22"
+            }
+          ]
+        },
+        {
+          "messageId": "msgR3ZthFh7DkY503rZYLilPg==",
+          "time": "2026-11-06 15:26:29",
+          "sender": "章旦旦",
+          "text": "[文件] 选练·数学加油包（11.6）.pdf fileId: 1zknDm0WR2LE4QOxsdEbPq4PWBQEx5rG",
+          "resources": [
+            {
+              "path": "files/07_选练·数学加油包（11.6）.pdf",
+              "name": "选练·数学加油包（11.6）.pdf",
+              "kind": "pdf",
+              "time": "2026-11-06 15:26:29",
+              "extracted": true
+            }
+          ]
+        },
+        {
+          "messageId": "msgW8CXxe49BNGFOUKrZX9Ksw==",
+          "time": "2026-11-06 15:32:40",
+          "sender": "章旦旦",
+          "text": "[图片消息](mediaId=$iwEcAqNqcGcDAQTRBLYF0QOIBrBZz5LKD1sG_Qq9j8kFCisAB9IiSk9wCAAJomltCgAL0gAB-Gw)",
+          "resources": [
+            {
+              "path": "files/08_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-06 15:32:40"
+            },
+            {
+              "path": "files/09_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-06 15:32:40"
+            }
+          ]
+        },
+        {
+          "messageId": "msgXOlK4Tz9DdGGh1pVG2BATA==",
+          "time": "2026-11-06 15:32:46",
+          "sender": "章旦旦",
+          "text": "雨棚下，快来接",
+          "resources": []
+        }
+      ]
+    }
+  ]
+}

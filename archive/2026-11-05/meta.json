@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-05",
+  "collectedAt": "2026-11-05T16:04:33",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "11.5语文  \n1.理解与车相关词语的分类方式，选一个字（鸟、笔、手、水、门、树等）照样子画一画四维图（写在家校本）2.背诵《悯农》说说诗句意思",
+        "[分享] 拼音小闯关 · 一年级拼读检测 https://a9f7815240396c5a7.app.workbuddy.host/?sharecode=OJVIHNAX3S https://a9f7815240396c5a7.app.workbuddy.host/?sharecode=OJVIHNAX3S url: https://a9f7815240396c5a7.app.workbuddy.host/?sharecode=OJVIHNAX3S",
+        "【拼音达人挑战】拼音学习已经结束，请家长督促孩子在家练习拼读，熟练后来学校过关，用时最短的20名同学可得到奖励，每个孩子在下周五之前都要过关哦！（拼读有困难的孩子从认读单个韵母开始练习，熟练后再拼。）"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-05 15:51:26"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-05 15:51:26"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgNSGC9vFWeCTZ6aBtEGBwJQ==",
+          "time": "2026-11-05 15:51:26",
+          "sender": "沈佳敏",
+          "text": "11.5语文  \n1.理解与车相关词语的分类方式，选一个字（鸟、笔、手、水、门、树等）照样子画一画四维图（写在家校本）[图片消息](mediaId=@lQDPJxfI6mQVgs3NAjTNBPSwIYyeAcgg5fMKvEp3pz63AA)2.背诵《悯农》说说诗句意思[图片消息](mediaId=@lQDPKIIpYAssgs3NA0TNBQOwCIFXIGUiSa4KvEp3pzksAA)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-05 15:51:26"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-05 15:51:26"
+            }
+          ]
+        },
+        {
+          "messageId": "msgeyVABVkX2eGRE2A5R2BdGw==",
+          "time": "2026-11-05 15:51:33",
+          "sender": "沈佳敏",
+          "text": "[分享] 拼音小闯关 · 一年级拼读检测 https://a9f7815240396c5a7.app.workbuddy.host/?sharecode=OJVIHNAX3S https://a9f7815240396c5a7.app.workbuddy.host/?sharecode=OJVIHNAX3S url: https://a9f7815240396c5a7.app.workbuddy.host/?sharecode=OJVIHNAX3S",
+          "resources": []
+        },
+        {
+          "messageId": "msga6Ndp5gvfJTk+1nAdwq8fQ==",
+          "time": "2026-11-05 15:52:25",
+          "sender": "沈佳敏",
+          "text": "【拼音达人挑战】拼音学习已经结束，请家长督促孩子在家练习拼读，熟练后来学校过关，用时最短的20名同学可得到奖励，每个孩子在下周五之前都要过关哦！（拼读有困难的孩子从认读单个韵母开始练习，熟练后再拼。）",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：11.5数学反馈.pdf）",
+        "（11.5数学反馈.pdf 提取）\n11 月 5 日数学反馈\n★学习内容：连加、连减\n1.读图：找数学信息，提数学问题。\n列算式：说清算式的意思。\n运算顺序：连加或连减都是从左往右算（注意第一步的得数要写\n在下面）\n2.思考题\n★回家任务：\n1.口答《口算》P20，计时。\n2.说错题：《课作》P33；读题《课作》P34。\n第4题错误较多，建议每个孩子都说一说解题思路，学会画图表达题\n意。"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/03_11.5数学反馈.pdf",
+          "name": "11.5数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-11-05 13:59:17",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgqI/TynMZhHmeoX2hxLX2nw==",
+          "time": "2026-11-05 13:59:17",
+          "sender": "章旦旦",
+          "text": "[文件] 11.5数学反馈.pdf fileId: NDoBb60VLkyEPZ0eSnjMNY6LWlemrZQ3",
+          "resources": [
+            {
+              "path": "files/03_11.5数学反馈.pdf",
+              "name": "11.5数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-11-05 13:59:17",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

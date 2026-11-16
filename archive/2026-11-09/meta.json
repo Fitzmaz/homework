@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-09",
+  "collectedAt": "2026-11-09T15:56:01",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "11.9语文  \n1.背诵对韵歌  \n2.二会字认读组词3.练写三会字3.一二单元注音练习有错的家长把汉字摘录到默写本，明天早上带来重写。"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg",
+        "files/03_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-09 15:54:15"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-09 15:54:15"
+        },
+        {
+          "path": "files/03_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-09 15:54:15"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgph1LIYt3C4N1TATvqPfi/A==",
+          "time": "2026-11-09 15:54:15",
+          "sender": "沈佳敏",
+          "text": "11.9语文  \n1.背诵对韵歌  \n2.二会字认读组词[图片消息](mediaId=@lQDPJw9MIdlR3yHMys0EUrBESAsBl1FhKgrBXKmN_DEA)3.练写三会字[图片消息](mediaId=@lQDPJwf5qe_Pb6HNCHDNBaCw7D4V9CaLhFgKwVVhyweJAA)3.一二单元注音练习有错的家长把汉字摘录到默写本，明天早上带来重写。[图片消息](mediaId=@lQDPKGUGm8rcFlHNA47NBLyw7HSxukNHf3oKwXF8WCGFAA)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-09 15:54:15"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-09 15:54:15"
+            },
+            {
+              "path": "files/03_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-09 15:54:15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：11.9数学反馈.pdf）",
+        "（11.9数学反馈.pdf 提取）\n11 月 9 日数学反馈\n★学习内容：两步计算练习课\n易错点：\n逐步拆分问题：两数相加等于 10，五种情况：1+9,2+8,3+7,4+6,5+5；再考虑一个\n数比另一个数多 2，推出 6-4=2；最后画图时注意，第一个盘子多，所以第一盘 6\n个，第二盘 4个。\n★回家任务：\n1.说错题：《课作》P36，《数学书》P61、62；读题《课作》P38。\n2.完成《数学书》P64：找规律，将表内空余算式补完。\n注：口算纸答对 80题以下的孩子，准备周三重测。"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/04_11.9数学反馈.pdf",
+          "name": "11.9数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-11-09 15:46:37",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msg/QpKFS3OLENXk8vdy/Qumg==",
+          "time": "2026-11-09 15:46:37",
+          "sender": "章旦旦",
+          "text": "[文件] 11.9数学反馈.pdf fileId: 9bN7RYPWdeEkRQN4tRxmONaQVZd1wyK0",
+          "resources": [
+            {
+              "path": "files/04_11.9数学反馈.pdf",
+              "name": "11.9数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-11-09 15:46:37",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
