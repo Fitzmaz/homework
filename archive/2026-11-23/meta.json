@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-23",
+  "collectedAt": "2026-11-23T16:56:17",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "11.23语文  \n1.按要求复习《秋天》，**背诵课文后家长在相应课后习题旁签字**。练字时注意**“子”的横撇收笔位置和长横之间留出空隙。**  \n2.预习第二课（今天检查了孩子们的预习情况，有三位同学没有完成，还有少数同学步骤不完整，请家长关注[抱拳]",
+        "补充一个作业：准备听写以上词语，明天记得带听写本。"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-23 14:46:34"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-23 16:55:10"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msg10C6M3wXqiLwXO8lEyA5/A==",
+          "time": "2026-11-23 14:46:34",
+          "sender": "沈佳敏",
+          "text": "11.23语文  \n1.按要求复习《秋天》，**背诵课文后家长在相应课后习题旁签字**。[图片消息](mediaId=@lQDPJwrQWbbJZIXNAW7NBKywm_0IV6w14fEK02g-qrE0AA)练字时注意**“子”的横撇收笔位置和长横之间留出空隙。**  \n2.预习第二课（今天检查了孩子们的预习情况，有三位同学没有完成，还有少数同学步骤不完整，请家长关注[抱拳]",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-23 14:46:34"
+            }
+          ]
+        },
+        {
+          "messageId": "msgNbSp1UUKsbkhDSJvyu8dbA==",
+          "time": "2026-11-23 16:55:10",
+          "sender": "沈佳敏",
+          "text": "[图片消息](mediaId=@lQDPJweMhlep7ZXNAZLNBA2w46KneoxEsa8K04V27rLqAA)补充一个作业：准备听写以上词语，明天记得带听写本。",
+          "resources": [
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-23 16:55:10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：11.23数学反馈107.pdf）",
+        "（11.23数学反馈107.pdf 提取）\n11 月 23 日数学反馈\n★学习内容：完成了一份期中练习+认识 11-20 各数\n能清晰表述：1 个十和（4）个一组成（14）；2 个十是 20。\n★回家任务：\n1.说期中练习上的错题。部分未订正完的明天继续带来批改。\n2.说错题：《作业本》P45、《加油包》。\n期中练习反馈："
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/03_11.23数学反馈107.pdf",
+          "name": "11.23数学反馈107.pdf",
+          "kind": "pdf",
+          "time": "2026-11-23 15:44:57",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgbvfPeCRVv7JfrElgzpRRGA==",
+          "time": "2026-11-23 15:44:57",
+          "sender": "章旦旦",
+          "text": "[文件] 11.23数学反馈107.pdf fileId: 3NwLYZXWywzANL5dc0k0kq4pJkyEqBQm",
+          "resources": [
+            {
+              "path": "files/03_11.23数学反馈107.pdf",
+              "name": "11.23数学反馈107.pdf",
+              "kind": "pdf",
+              "time": "2026-11-23 15:44:57",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

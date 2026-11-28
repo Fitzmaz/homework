@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-17",
+  "collectedAt": "2026-11-17T15:54:40",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "11.17  \n1.大声朗读P79课文，读正确，读流利，读出感情。  \n2.认读二会字，组词3.练字  \n        今天学习了新笔画“横斜勾”，写起来有一定难度，希望每个小朋友回家认真练习。"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-17 14:52:07"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-17 14:52:07"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgwUrPY6eQNGM0smzXNTGgkw==",
+          "time": "2026-11-17 14:52:07",
+          "sender": "沈佳敏",
+          "text": "11.17  \n1.大声朗读P79课文，读正确，读流利，读出感情。  \n2.认读二会字，组词[图片消息](mediaId=@lQDPKGiB6d-MPMHM3c0DyLC1kWX5QQnSWQrLr8sglC4A)3.练字  \n        今天学习了新笔画“横斜勾”，写起来有一定难度，希望每个小朋友回家认真练习。[图片消息](mediaId=@lQDPJw0xtiPcoIHNAzjNBLawk_0RKxjjmTAKy69CsU66AA)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-17 14:52:07"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-17 14:52:07"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：11.17数学反馈107.pdf）",
+        "（11.17数学反馈107.pdf 提取）\n？只\n11 月 17 日数学反馈\n★学习内容：第二单元小练习\n先确定 2 和 6 中间的数是 4，找到规律 7 个小朋友需要 7 瓶水，已经有 4 瓶了，\n是依次加 2，再想几+2=2，6+2=几 还差几瓶？ 7-4=3（瓶）\n第（3）题，这一小题没有括号，容易漏做，建议看序号答题，（1）-（4）小题按顺序做完。\n第（4）题，看关键词“从大到小排序”，把最大的数放最前面；看“>”，把最大的数放最前面。\n用画图的方式理解题意，再看图列式解答。\n3+6=9（只） 2+1+6=9（只） 3+7-1=9（只）\n★回家任务：\n1. 口答《5 分钟口算（3）》2 遍，明天带空白来校测；\n2. 说错题《第二单元小练习》；\n3. 准备一个计数器、20 根小棒、5 根橡皮筋（绑小棒用）",
+        "（文件：5分钟口算练习（3）.xlsx）",
+        "（附件 5分钟口算练习（3）.xlsx，见 files/04_5分钟口算练习（3）.xlsx）"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/03_11.17数学反馈107.pdf",
+          "name": "11.17数学反馈107.pdf",
+          "kind": "pdf",
+          "time": "2026-11-17 15:37:00",
+          "extracted": true
+        },
+        {
+          "path": "files/04_5分钟口算练习（3）.xlsx",
+          "name": "5分钟口算练习（3）.xlsx",
+          "kind": "other",
+          "time": "2026-11-17 15:37:25"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgXs3dCZiu26jurXVqdTNvjw==",
+          "time": "2026-11-17 15:37:00",
+          "sender": "章旦旦",
+          "text": "[文件] 11.17数学反馈107.pdf fileId: 0eMKjyp81Y4DKP5nCZkn9Orb8xAZB1Gv",
+          "resources": [
+            {
+              "path": "files/03_11.17数学反馈107.pdf",
+              "name": "11.17数学反馈107.pdf",
+              "kind": "pdf",
+              "time": "2026-11-17 15:37:00",
+              "extracted": true
+            }
+          ]
+        },
+        {
+          "messageId": "msgfJrjrhlR6JW2hRN28UDIjA==",
+          "time": "2026-11-17 15:37:25",
+          "sender": "章旦旦",
+          "text": "[文件] 5分钟口算练习（3）.xlsx fileId: 1DKw2zgV23kg4Yq1hdNzDbk4JB5r9YAn",
+          "resources": [
+            {
+              "path": "files/04_5分钟口算练习（3）.xlsx",
+              "name": "5分钟口算练习（3）.xlsx",
+              "kind": "other",
+              "time": "2026-11-17 15:37:25"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-16",
+  "collectedAt": "2026-11-16T17:23:22",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "11.16  \n1.朗读P76课文  \n2.认读二会字、组词3.记一记今天学的三个偏旁再举例说说同偏旁的字  \n包子头：句  \n单人旁：你、他  \n竹字头：笑、第  \n4.练字  \n5.摘录注错音的字在默写本，明天来校默写"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg",
+        "files/03_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-16 15:52:00"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-16 15:52:00"
+        },
+        {
+          "path": "files/03_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-16 15:52:00"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msghQIS7ZB6+28Vyc1D75Z/Sw==",
+          "time": "2026-11-16 15:52:00",
+          "sender": "沈佳敏",
+          "text": "11.16  \n1.朗读P76课文  \n2.认读二会字、组词[图片消息](mediaId=@lQDPKeHPKPjJLeHM080EILAA0XpuPwr5PQrKc_-15AsA)3.记一记今天学的三个偏旁再举例说说同偏旁的字  \n包子头：句  \n单人旁：你、他  \n竹字头：笑、第  \n4.练字  \n5.摘录注错音的字在默写本，明天来校默写[图片消息](mediaId=@lQDPJxERD22d7GHNA47NBLyw3oYOELsNGqgKynPNkLUaAA)[图片消息](mediaId=@lQDPKHs73BKqPGHNA47NBLywNMlbXWClryUKynPNkFIbAA)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-16 15:52:00"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-16 15:52:00"
+            },
+            {
+              "path": "files/03_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-16 15:52:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：11.16数学反馈107.pdf）",
+        "（11.16数学反馈107.pdf 提取）\n11 月 16 日数学反馈\n★学习内容：第二单元拓展与提高（2）——解决问题\n个别题较灵活（如下），建议家长今晚再帮孩子复盘一下。\n今天还做了一张“课堂练习”（答案详见第 2 页），内容都是上课题\n目变化数字，部分孩子做的不太理解，请家长多关注。\n★回家任务：\n①复习第二单元。\n②说错题“课堂练习”。\n注：口算纸答对 80 题以下的孩子，明天重测。"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/04_11.16数学反馈107.pdf",
+          "name": "11.16数学反馈107.pdf",
+          "kind": "pdf",
+          "time": "2026-11-16 15:48:11",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgKpW8rEoEkpZXow9x8aLkyg==",
+          "time": "2026-11-16 15:48:11",
+          "sender": "章旦旦",
+          "text": "[文件] 11.16数学反馈107.pdf fileId: PwkYGxZV33pMvYlNhr0ykXNvVAgozOKL",
+          "resources": [
+            {
+              "path": "files/04_11.16数学反馈107.pdf",
+              "name": "11.16数学反馈107.pdf",
+              "kind": "pdf",
+              "time": "2026-11-16 15:48:11",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

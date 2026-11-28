@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-18",
+  "collectedAt": "2026-11-18T16:27:29",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "11.18\n1.七彩星期三\n2.复习四单元，准备课堂练习"
+      ],
+      "images": [],
+      "attachments": [],
+      "messages": [
+        {
+          "messageId": "msgU8YeW0JFDePQH/M3Dejo8Q==",
+          "time": "2026-11-18 16:23:41",
+          "sender": "沈佳敏",
+          "text": "11.18\n1.七彩星期三\n2.复习四单元，准备课堂练习",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：5分钟口算练习（4）.xlsx）",
+        "（附件 5分钟口算练习（4）.xlsx，见 files/01_5分钟口算练习（4）.xlsx）",
+        "（文件：11.18数学反馈.pdf）",
+        "（11.18数学反馈.pdf 提取）\n11 月 18 日数学反馈\n★学习内容：第三单元《认识立体图形》复习\n1.通过认一认、数一数、搭一搭复习立体图形\n认一认（图形特征）：注意⑨上大下小，不是圆柱。\n2.完成《认识立体图形复习练习（一）》\n★回家任务：\n1.口答《口算练习（4）》2 遍，明天带空白纸来校测。\n2.说《认识立体图形复习练习（一）》错题。\n提醒：1.《口算大闯关》P23今天在校已做，部分还没做完的孩子回家补上。\n2.计数器、小棒和皮筋，周五带来上课，明天不需要。\n数一数：一边数一边做标记，最后检查有没有\n遗漏（没有做上标记的图形）。\n搭一搭：不仅要关注图形，还有关注位置。\n这个图形只有 2 个面是正方形，不是正方体。\n正方体要每个面（6 个）都是正方形。\n有次序地看题、做题，圈一圈不能遗漏。\n图形的数量对应清楚。"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/01_5分钟口算练习（4）.xlsx",
+          "name": "5分钟口算练习（4）.xlsx",
+          "kind": "other",
+          "time": "2026-11-18 14:37:02"
+        },
+        {
+          "path": "files/02_11.18数学反馈.pdf",
+          "name": "11.18数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-11-18 15:36:42",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgrqjzT1+2CKqTAvVFgEdvWA==",
+          "time": "2026-11-18 14:37:02",
+          "sender": "章旦旦",
+          "text": "[文件] 5分钟口算练习（4）.xlsx fileId: QBnd5ExVEyqG0XzKHakxK3vdVyeZqMmz",
+          "resources": [
+            {
+              "path": "files/01_5分钟口算练习（4）.xlsx",
+              "name": "5分钟口算练习（4）.xlsx",
+              "kind": "other",
+              "time": "2026-11-18 14:37:02"
+            }
+          ]
+        },
+        {
+          "messageId": "msgpSJvTLcNbnAyle40lRIEoQ==",
+          "time": "2026-11-18 15:36:42",
+          "sender": "章旦旦",
+          "text": "[文件] 11.18数学反馈.pdf fileId: 1OQX0akWmXL7w0n1iNYPnDmy8GlDd3mE",
+          "resources": [
+            {
+              "path": "files/02_11.18数学反馈.pdf",
+              "name": "11.18数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-11-18 15:36:42",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

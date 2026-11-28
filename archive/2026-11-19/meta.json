@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-19",
+  "collectedAt": "2026-11-19T16:24:40",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "11.19语文\n1.认读P80生字\n2.练写“工、厂、门、卫”\n3.查收四单元课堂练习，说错题\n4.准备明天拼音闯关，记得带闯关纸！"
+      ],
+      "images": [
+        "files/01_图片.png",
+        "files/02_图片.png"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.png",
+          "name": "图片.png",
+          "kind": "image",
+          "time": "2026-11-19 14:24:05"
+        },
+        {
+          "path": "files/02_图片.png",
+          "name": "图片.png",
+          "kind": "image",
+          "time": "2026-11-19 14:24:05"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgjdqLz03Br+NJhaQQFJ1AFQ==",
+          "time": "2026-11-19 14:24:05",
+          "sender": "沈佳敏",
+          "text": "[图片消息](mediaId=$iwEdAqNwbmcDAQTRAlgF0QNUBrBFCVGWagks5grOPMHismAAB9IawSTJCAAJomltCgAL0gADWFQ)",
+          "resources": [
+            {
+              "path": "files/01_图片.png",
+              "name": "图片.png",
+              "kind": "image",
+              "time": "2026-11-19 14:24:05"
+            },
+            {
+              "path": "files/02_图片.png",
+              "name": "图片.png",
+              "kind": "image",
+              "time": "2026-11-19 14:24:05"
+            }
+          ]
+        },
+        {
+          "messageId": "msg6lH1RW1t5zBBrKFLJGcwMQ==",
+          "time": "2026-11-19 16:21:06",
+          "sender": "沈佳敏",
+          "text": "11.19语文\n1.认读P80生字\n2.练写“工、厂、门、卫”\n3.查收四单元课堂练习，说错题\n4.准备明天拼音闯关，记得带闯关纸！",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：11.19数学反馈.pdf）",
+        "（11.19数学反馈.pdf 提取）\n11 月 19 日数学反馈\n★学习内容：第三单元《认识立体图形》复习（二）\n1. 通过拼一拼、切一切、数一数复习立体图形\n2.完成《认识立体图形复习练习（二）》\n★回家任务：\n1. 自主准备明天口算比赛。\n2.说《认识立体图形复习练习（二）》错题。\n段数=切割数+1 建议家里切面包操作一下。\n一层层有序数，不要忘了隐藏方块。 明确拼成大正方体至少 8 块小正方体，再大\n一些还可以是 27、64、125 等。\n本题错误最大原因是不会连贯读题，没\n有有序答题。平时要多练习独立读题、\n做题，后续小练习都是自主读题。",
+        "提醒：明天带计数器、小棒和捆小棒的皮筋。"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/03_11.19数学反馈.pdf",
+          "name": "11.19数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-11-19 13:56:20",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgqPjc/jHcWSEvvZH0rKbC7A==",
+          "time": "2026-11-19 13:56:20",
+          "sender": "章旦旦",
+          "text": "[文件] 11.19数学反馈.pdf fileId: 14dA3GK8gGw2Y0pDCvPaXNGO89ekBD76",
+          "resources": [
+            {
+              "path": "files/03_11.19数学反馈.pdf",
+              "name": "11.19数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-11-19 13:56:20",
+              "extracted": true
+            }
+          ]
+        },
+        {
+          "messageId": "msgyHXRfOe6aqE7q4kshxa3rw==",
+          "time": "2026-11-19 14:43:50",
+          "sender": "章旦旦",
+          "text": "提醒：明天带计数器、小棒和捆小棒的皮筋。",
+          "resources": []
+        }
+      ]
+    }
+  ]
+}

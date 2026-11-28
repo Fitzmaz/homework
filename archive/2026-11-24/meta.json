@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-24",
+  "collectedAt": "2026-11-24T17:10:14",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "11.24语文  \n1.复习《江南》，背诵签字。  \n2.预习《四季》  \n3.准备听写4.今天听写的错词在听写本上重听，家长签字。"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-24 13:39:05"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-24 13:39:05"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgBB1/cPBNNk0wW3OXPjA1xg==",
+          "time": "2026-11-24 13:39:05",
+          "sender": "沈佳敏",
+          "text": "11.24语文  \n1.复习《江南》，背诵签字。  \n2.预习《四季》  \n3.准备听写[图片消息](mediaId=@lQDPJwL_djGnfIXNAc3NBDWw-bXOt78rr30K1KH9ExJcAA)4.今天听写的错词在听写本上重听，家长签字。[图片消息](mediaId=@lQDPJwgoDFGd4QXNCQrNDTuwSArPRyBq0aIK1KIbc-6wAA)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-24 13:39:05"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-24 13:39:05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：11.25数学反馈107.pdf）",
+        "（11.25数学反馈107.pdf 提取）\n11 月 25 日数学反馈\n★学习内容：11-20 各数认识\n①数位：个位和十位，知道从右边起第一位是个位，第二位是十位。\n②掌握不同数位上数字表示不同的意义，个位上的几颗珠子表示几个\n一，十位上的几颗珠子表示几个十。\n③写数时，从高位写起，有几个十在十位上写几；有几个一就在个位\n上写几\n④有序数数：从小到大、从大到小、1 个1 个数、2 个 2 个数（这块\n内容上课口答没问题，独立作业问题很多，需要多巩固。）\n⑤计数器拨数\n★回家任务：\n①说错题《作业本》P46、47。\n②查漏补缺：近期作业本44-47页错误较多，建议巩固类似题。（这\n几课内容以后就是练习卷的填空考点。）"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/03_11.25数学反馈107.pdf",
+          "name": "11.25数学反馈107.pdf",
+          "kind": "pdf",
+          "time": "2026-11-24 12:56:23",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msg6LPuHOxngIlVGMx7jkS2zw==",
+          "time": "2026-11-24 12:56:23",
+          "sender": "章旦旦",
+          "text": "[文件] 11.25数学反馈107.pdf fileId: G53mjyd80OK9l1wPfzlXeNrKJ6zbX04v",
+          "resources": [
+            {
+              "path": "files/03_11.25数学反馈107.pdf",
+              "name": "11.25数学反馈107.pdf",
+              "kind": "pdf",
+              "time": "2026-11-24 12:56:23",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
