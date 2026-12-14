@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-09",
+  "collectedAt": "2026-12-09T15:25:29",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "（文件：五六单元复习.pptx）",
+        "（附件 五六单元复习.pptx，见 files/01_五六单元复习.pptx）",
+        "12.9  \n1.七彩星期三  \n2.错词重听3.准备五六单元练习  \n今天学校里上了复习课，但是课堂上无法检验每个孩子的掌握程度，回家之后，建议家长再一对一的给孩子过一遍PPT，查漏补缺[抱拳]"
+      ],
+      "images": [
+        "files/02_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_五六单元复习.pptx",
+          "name": "五六单元复习.pptx",
+          "kind": "other",
+          "time": "2026-12-09 14:56:16"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-12-09 14:56:25"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgL3tWUQE1kbL7tLssD3DS4g==",
+          "time": "2026-12-09 14:56:16",
+          "sender": "沈佳敏",
+          "text": "[文件] 五六单元复习.pptx fileId: OG9lyrgJPGXErQy6CPdG455GVzN67Mw4",
+          "resources": [
+            {
+              "path": "files/01_五六单元复习.pptx",
+              "name": "五六单元复习.pptx",
+              "kind": "other",
+              "time": "2026-12-09 14:56:16"
+            }
+          ]
+        },
+        {
+          "messageId": "msgslfh8LCytuTVTmuLOgAm9g==",
+          "time": "2026-12-09 14:56:25",
+          "sender": "沈佳敏",
+          "text": "12.9  \n1.七彩星期三  \n2.错词重听[图片消息](mediaId=@lQDPJxliL_qopyHNA47NBLywjSp3tOfuUaMK5-myHmIdAA)3.准备五六单元练习  \n今天学校里上了复习课，但是课堂上无法检验每个孩子的掌握程度，回家之后，建议家长再一对一的给孩子过一遍PPT，查漏补缺[抱拳]",
+          "resources": [
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-12-09 14:56:25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：12.9数学反馈.pdf）",
+        "（12.9数学反馈.pdf 提取）\n12 月 9 日数学反馈\n★学习内容：《9加几》练一练\n1.《数学书》p90\n2. 拓展练习\n2.完成《课作》p57\n★回家任务：\n1. 说《课作》p57 错题。\n2. 口答《口算大闯关》p29 两遍。\n从大到小排序"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/03_12.9数学反馈.pdf",
+          "name": "12.9数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-12-09 14:30:05",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgt03bGxcSxucOqYNSegDllA==",
+          "time": "2026-12-09 14:30:05",
+          "sender": "章旦旦",
+          "text": "[文件] 12.9数学反馈.pdf fileId: yQod3RxJKNMEOxRASYm1RQ9PVkb4Mw9r",
+          "resources": [
+            {
+              "path": "files/03_12.9数学反馈.pdf",
+              "name": "12.9数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-12-09 14:30:05",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

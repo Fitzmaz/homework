@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-30",
+  "collectedAt": "2026-11-30T15:53:18",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "11.30语文  \n1.复习《雪地里的小画家》  \n2.预习园地五  \n3.错字摘到听写本，明天来校重注"
+      ],
+      "images": [
+        "files/01_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-11-30 15:52:40"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgCVL2o0gzYl32DmjPY4XR3A==",
+          "time": "2026-11-30 15:52:40",
+          "sender": "沈佳敏",
+          "text": "11.30语文  \n1.复习《雪地里的小画家》  \n2.预习园地五  \n3.错字摘到听写本，明天来校重注[图片消息](mediaId=@lQDPJv_M6qQwSrnNA47NBLywq7tYB3wAkgMK3HqBGBx_AA)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-11-30 15:52:40"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：11.30数学反馈.pdf）",
+        "（11.30数学反馈.pdf 提取）\n11 月 30日数学反馈\n★学习内容：解决问题（排队问题 1）\n1、用数一数、画一画、算一算表示题意。\n2.掌握画图和列算式的方法，列算式要知道算式中每一步的含义。\n15－10－1=4（人）\n15 表示：从第 1 个到第 15 个一共有 15 个人；\n－10 表示：去掉前10 个人（留下第 10 个后面的 5 个人）\n－1 表示：去掉第 15 个人\n★回家任务：\n1.口算纸没到80题的，准备明天重测。\n2.说《课堂作业本》P51、加油包错题。\n提醒：以后每天书包带一本草稿本。\n计数单位要写汉\n字，单位一般在几\n个几种，“个”字\n的后面。",
+        "数学书P83、84中的第1、2、3、6、7题是放学前半小时作业课做的，如果孩子没完成，请批评孩子不认真，并让孩子在家补完。[握手][握手][握手]"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/02_11.30数学反馈.pdf",
+          "name": "11.30数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-11-30 15:03:55",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msg+l/xo8RvbK8Khy73A87uYw==",
+          "time": "2026-11-30 15:03:55",
+          "sender": "章旦旦",
+          "text": "[文件] 11.30数学反馈.pdf fileId: b9Y4gmKWradA4yY0HrrXKekE8GXn6lpz",
+          "resources": [
+            {
+              "path": "files/02_11.30数学反馈.pdf",
+              "name": "11.30数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-11-30 15:03:55",
+              "extracted": true
+            }
+          ]
+        },
+        {
+          "messageId": "msgqJaJFXQpCOMcg60w8cSNjw==",
+          "time": "2026-11-30 15:25:33",
+          "sender": "章旦旦",
+          "text": "数学书P83、84中的第1、2、3、6、7题是放学前半小时作业课做的，如果孩子没完成，请批评孩子不认真，并让孩子在家补完。[握手][握手][握手]",
+          "resources": []
+        }
+      ]
+    }
+  ]
+}

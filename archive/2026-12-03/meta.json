@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-03",
+  "collectedAt": "2026-12-03T14:42:43",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "12.3语文  \n1.复习《小小的船》  \n2.准备五单元生字注音"
+      ],
+      "images": [
+        "files/01_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-12-03 13:42:04"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msg0MgQiUzNj3OrZM3ZZdTCog==",
+          "time": "2026-12-03 13:42:04",
+          "sender": "沈佳敏",
+          "text": "12.3语文  \n1.复习《小小的船》  \n2.准备五单元生字注音[图片消息](mediaId=@lQDPKdDKri3DZwnNBffNBLWwVFT99dS9fAYK4BWkVLzRAA)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-12-03 13:42:04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：12.3数学反馈.pdf）",
+        "（12.3数学反馈.pdf 提取）\n12 月 3 日数学反馈\n★学习内容：\n①课本 P86 练一练\n②拓展练习：图形表示数\n同种图形表示相同数，只有一种未知图形的算式先入手。\n先观察找可以打包的算式，将打包算式的结果代入另一个算式，一步步解未知数。\n③作业本 P54\n★回家任务：\n①说错题《课本》P86，《作业本》P54；\n②口答《口算大闯关》P27两遍。\n这几道填空题几乎每节课都在问\n答，孩子们口答很不错，落实到\n笔头错误率很高，在家复习建议\n笔写。注意：计数单位要写汉字，\n计数单位一般在几个几，“个”\n字的后面。\n先明确属于“排队问题：去头去\n尾”，再画图、列式。"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/02_12.3数学反馈.pdf",
+          "name": "12.3数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-12-03 14:31:36",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgpuQrf3ooFKIRZaj6B41qZQ==",
+          "time": "2026-12-03 14:31:36",
+          "sender": "章旦旦",
+          "text": "[文件] 12.3数学反馈.pdf fileId: DnRL6jAJMP7EwybeiA2eL2zaVyMoPYe1",
+          "resources": [
+            {
+              "path": "files/02_12.3数学反馈.pdf",
+              "name": "12.3数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-12-03 14:31:36",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

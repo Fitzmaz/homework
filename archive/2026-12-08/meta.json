@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-08",
+  "collectedAt": "2026-12-08T15:50:19",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "12.8语文  \n1.复习《两件宝》  \n2.预习P90-92  \n3.准备听写"
+      ],
+      "images": [
+        "files/01_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-12-08 15:05:29"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgU61Rqvjlog+wR7kcRYuUqg==",
+          "time": "2026-12-08 15:05:29",
+          "sender": "沈佳敏",
+          "text": "12.8语文  \n1.复习《两件宝》  \n2.预习P90-92  \n3.准备听写[图片消息](mediaId=@lQDPJwQQT0-lBPHNAmHNBKew0J9_dC3-gWIK5qOUQQRVAA)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-12-08 15:05:29"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：12.8数学反馈107.pdf）",
+        "（12.8数学反馈107.pdf 提取）\n12 月 8 日数学反馈\n★学习内容：第四单元小练习\n今天是统一读完题再做的。\n★回家任务：\n1.口答《口算大闯关》P28两遍；\n2.第四单元练习，错题说清正确思路。"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/02_12.8数学反馈107.pdf",
+          "name": "12.8数学反馈107.pdf",
+          "kind": "pdf",
+          "time": "2026-12-08 15:46:07",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgC1VY/uCT6ObAVSzkoCf7pw==",
+          "time": "2026-12-08 15:46:07",
+          "sender": "章旦旦",
+          "text": "[文件] 12.8数学反馈107.pdf fileId: b9Y4gmKWradA4yY0Hr7Kg6Z68GXn6lpz",
+          "resources": [
+            {
+              "path": "files/02_12.8数学反馈107.pdf",
+              "name": "12.8数学反馈107.pdf",
+              "kind": "pdf",
+              "time": "2026-12-08 15:46:07",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

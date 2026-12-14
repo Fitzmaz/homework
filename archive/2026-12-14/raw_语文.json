@@ -1,0 +1,98 @@
+{
+  "complete": true,
+  "contractVersion": "im.message-list.v1",
+  "count": 1,
+  "failedCount": 0,
+  "failures": [],
+  "hasMore": false,
+  "identityResult": {
+    "nameComparisonAllowed": false,
+    "negativeConclusionAllowed": true,
+    "stableIdField": "senderId",
+    "status": "evaluated"
+  },
+  "messages": [
+    {
+      "conversationId": "cidknUlXVhLJT5hDJeD0r7ZwQ==",
+      "createTime": "2026-12-14 15:54:20",
+      "messageId": "msgsfXX+fr52wl4JYskkLImgQ==",
+      "messageType": "richText",
+      "resourceRefs": [
+        {
+          "download": {
+            "arguments": {
+              "message-id": "msgsfXX+fr52wl4JYskkLImgQ==",
+              "open-conversation-id": "cidknUlXVhLJT5hDJeD0r7ZwQ==",
+              "resource-id": "@lQDPJx9-hKzhDR3NCKXNDYCwdx7KnLZPNd4K7oEe05MXAA",
+              "type": "mediaId"
+            },
+            "missing": [],
+            "ready": true,
+            "shortcut": "+messages-resource-download"
+          },
+          "resourceId": "@lQDPJx9-hKzhDR3NCKXNDYCwdx7KnLZPNd4K7oEe05MXAA",
+          "resourceIdType": "mediaId",
+          "type": "mediaId"
+        }
+      ],
+      "sender": "沈佳敏",
+      "senderId": "DBfDYii4KdCzCrnErNFP3kqtHYQ6vJvhDD",
+      "text": "12.14  \n1.复习《比尾巴》背诵签字  \n2.预习《乌鸦喝水》  \n3.订正写字考级纸  \n周五进行了模拟考级，给孩子们进行了初定级，最高四级，没有打🌟的汉字回家修改明天上交（书写痕迹偏淡的孩子家长关注一下，如果是铅笔的问题要及时换更合适的铅笔）[图片消息](mediaId=@lQDPJx9-hKzhDR3NCKXNDYCwdx7KnLZPNd4K7oEe05MXAA)"
+    }
+  ],
+  "nextActions": [],
+  "pagesFetched": 1,
+  "paginationKnown": true,
+  "partial": false,
+  "queryRange": {
+    "endTime": "2026-12-15T00:00:00+08:00",
+    "order": "asc",
+    "semantics": "[start,end)",
+    "startTime": "2026-12-14T00:00:00+08:00"
+  },
+  "resolvedFilters": {
+    "senders": [
+      {
+        "status": "resolved",
+        "entityType": "user",
+        "query": "DBfDYii4KdCzCrnErNFP3kqtHYQ6vJvhDD",
+        "matchType": "stable_id",
+        "selected": {
+          "openDingTalkId": "DBfDYii4KdCzCrnErNFP3kqtHYQ6vJvhDD"
+        }
+      }
+    ]
+  },
+  "resourceDownloads": {
+    "deduplicatedCount": 0,
+    "discoveredCount": 1,
+    "downloadedCount": 1,
+    "downloads": [
+      {
+        "localPath": "res_语文/lQDPJx9-hKzhDR3NCKXNDYCwdx7KnLZPNd4K7oEe05MXAA_3456_2213.jpg",
+        "messageId": "msgsfXX+fr52wl4JYskkLImgQ==",
+        "resourceId": "@lQDPJx9-hKzhDR3NCKXNDYCwdx7KnLZPNd4K7oEe05MXAA",
+        "resourceType": "mediaId",
+        "sizeBytes": 484899
+      }
+    ],
+    "failedCount": 0,
+    "failures": [],
+    "ok": true,
+    "partial": false,
+    "requestedCount": 1
+  },
+  "senderFilter": {
+    "applied": true,
+    "inputs": [
+      "DBfDYii4KdCzCrnErNFP3kqtHYQ6vJvhDD"
+    ],
+    "mode": "sender",
+    "requested": true,
+    "status": "applied"
+  },
+  "stopReason": "source_complete",
+  "truncated": false,
+  "truncatedByPageLimit": false,
+  "truncatedByResultLimit": false
+}

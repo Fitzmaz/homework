@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-02",
+  "collectedAt": "2026-12-02T18:47:03",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "12.2语文  \n1.错词重听2.七彩星期三"
+      ],
+      "images": [
+        "files/01_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-12-02 12:25:32"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msg8tdOcSBoZq4fo1/XqF2OIA==",
+          "time": "2026-12-02 12:25:32",
+          "sender": "沈佳敏",
+          "text": "12.2语文  \n1.错词重听[图片消息](mediaId=@lQDPJwt0-A1qC3HNA47NBLywUCt18MUmodoK3sD7mbuVAA)2.七彩星期三",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-12-02 12:25:32"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：12.2数学反馈107.pdf）",
+        "（12.2数学反馈107.pdf 提取）\n12 月 2 日数学反馈\n★学习内容：整理与复习\n1.数的组成: 1个十和 4个一组成 14；14里面有1 个十和4 个一\n2.排队问题 4 种类型\n部分孩子掌握不扎实，后续一定要理解到位，本学期接下来所有单元练习都会出现排队问题。（我会把测\n试题发群里，家长可以变化数字或者情境让孩子练习巩固）\n★回家任务：\n1.口答《口算大闯关》p26，计时。\n2.说《课堂作业本》P53、《排队问题过关小练习》错题。\n3.完成《书》p87数学游戏（小猫图）。\n（提醒：个别没有草稿本的孩子，请准备一本天天放书包）",
+        "（文件：排队问题过关小练习.docx）",
+        "（附件 排队问题过关小练习.docx，见 files/03_排队问题过关小练习.docx）"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/02_12.2数学反馈107.pdf",
+          "name": "12.2数学反馈107.pdf",
+          "kind": "pdf",
+          "time": "2026-12-02 15:15:34",
+          "extracted": true
+        },
+        {
+          "path": "files/03_排队问题过关小练习.docx",
+          "name": "排队问题过关小练习.docx",
+          "kind": "other",
+          "time": "2026-12-02 15:17:12"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgomNXunbpEx2sJAOf9hXltw==",
+          "time": "2026-12-02 15:15:34",
+          "sender": "章旦旦",
+          "text": "[文件] 12.2数学反馈107.pdf fileId: y20BglGWOX0Aq63YiDn4q0q1VA7depqY",
+          "resources": [
+            {
+              "path": "files/02_12.2数学反馈107.pdf",
+              "name": "12.2数学反馈107.pdf",
+              "kind": "pdf",
+              "time": "2026-12-02 15:15:34",
+              "extracted": true
+            }
+          ]
+        },
+        {
+          "messageId": "msgrg0PTKvk3cHxKtClS2WhsQ==",
+          "time": "2026-12-02 15:17:12",
+          "sender": "章旦旦",
+          "text": "[文件] 排队问题过关小练习.docx fileId: 14dA3GK8gGw2Y0pDCvY3nP9O89ekBD76",
+          "resources": [
+            {
+              "path": "files/03_排队问题过关小练习.docx",
+              "name": "排队问题过关小练习.docx",
+              "kind": "other",
+              "time": "2026-12-02 15:17:12"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
