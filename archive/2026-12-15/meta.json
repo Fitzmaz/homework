@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-15",
+  "collectedAt": "2026-12-15T13:27:41",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "12.15  \n1.复习《乌鸦喝水》借助板书关键词，把故事讲给爸爸妈妈听。2.预习《雨点儿》  \n3.准备听写"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-12-15 13:26:54"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-12-15 13:26:54"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msg037JcCG9cq9X4XSzM0QezQ==",
+          "time": "2026-12-15 13:26:54",
+          "sender": "沈佳敏",
+          "text": "12.15  \n1.复习《乌鸦喝水》借助板书关键词，把故事讲给爸爸妈妈听。[图片消息](mediaId=@lQDPJxXesqdIo6XNAqDNBLawnOtDEoCWvCYK76iGKvTQAA)2.预习《雨点儿》  \n3.准备听写[图片消息](mediaId=@lQDPJxs7IB7drWXNBkPNBGOwDB6qITtgtw8K76jyhTJ4AA)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-12-15 13:26:54"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-12-15 13:26:54"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：12.15数学反馈.pdf）",
+        "（12.15数学反馈.pdf 提取）\n12 月 15 日数学反馈\n★学习内容：\n1.“5、4、3、2 加几”，其实就是9、8、7、6 加几的变形，所以计\n算方法是一样的。\n①凑十法（两个加数相差较大时，建议拆小数，凑大数）\n②交换两个加数的位置，和不变。\n2.有序说全所有和是13的算式。\n★回家任务：\n①口答《口算大闯关》P32两遍，计时。\n②自主练习20以内进位加法。\n提醒：①不识字孩子读题：《作业本》P62。\n②口算（7）今天还没达到80题的孩子明天继续重测。"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/03_12.15数学反馈.pdf",
+          "name": "12.15数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-12-15 11:47:15",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgU/Vg74fdxSrY8mCWjHjdPg==",
+          "time": "2026-12-15 11:47:15",
+          "sender": "章旦旦",
+          "text": "[文件] 12.15数学反馈.pdf fileId: 1zknDm0WR2LE4QOxsLGaPY6QWBQEx5rG",
+          "resources": [
+            {
+              "path": "files/03_12.15数学反馈.pdf",
+              "name": "12.15数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-12-15 11:47:15",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

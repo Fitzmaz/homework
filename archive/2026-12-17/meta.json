@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-17",
+  "collectedAt": "2026-12-17T15:52:10",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "（文件：七单元练习反馈.docx）",
+        "（附件 七单元练习反馈.docx，见 files/01_七单元练习反馈.docx）",
+        "12.17\n1.查收练习，说错。\n2.复习《雨点儿》"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/01_七单元练习反馈.docx",
+          "name": "七单元练习反馈.docx",
+          "kind": "other",
+          "time": "2026-12-17 15:40:35"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgWQwRE/ZwNUIk+djJ3u1zjA==",
+          "time": "2026-12-17 15:40:35",
+          "sender": "沈佳敏",
+          "text": "[文件] 七单元练习反馈.docx fileId: nYMoO1rWx62AjywdTeGKOGMgJ47Z3je9",
+          "resources": [
+            {
+              "path": "files/01_七单元练习反馈.docx",
+              "name": "七单元练习反馈.docx",
+              "kind": "other",
+              "time": "2026-12-17 15:40:35"
+            }
+          ]
+        },
+        {
+          "messageId": "msg8WjEAUgirnSn0u3ZZSxMLg==",
+          "time": "2026-12-17 15:40:47",
+          "sender": "沈佳敏",
+          "text": "12.17\n1.查收练习，说错。\n2.复习《雨点儿》",
+          "resources": []
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：12.17数学反馈.pdf）",
+        "（12.17数学反馈.pdf 提取）\n12 月 17 日数学反馈\n★学习内容：\n1.从题中读取信息时，可以是多角度的。可以按位置，按颜色、按性\n别……注意点：计算时要同一分类标准。\n提醒：若解题时只要求写一个算式，建议按位置这种清晰的分类标准\n来观察，不容易数错。\n2.画图：自己设计多角度思考问题。\n★回家任务：\n①说《作业本》P63第2、3 题的两个角度思考的信息。读P64题目。\n②口答《口算大闯关》P35，计时。\n③自主练习进位加法，准备第二次口算比赛。"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/02_12.17数学反馈.pdf",
+          "name": "12.17数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-12-17 15:43:10",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msg96l036lkpBhgRpDe4fR8ig==",
+          "time": "2026-12-17 15:43:10",
+          "sender": "章旦旦",
+          "text": "[文件] 12.17数学反馈.pdf fileId: OG9lyrgJPGXErQy6C7gBwOr7VzN67Mw4",
+          "resources": [
+            {
+              "path": "files/02_12.17数学反馈.pdf",
+              "name": "12.17数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-12-17 15:43:10",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

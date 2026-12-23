@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-21",
+  "collectedAt": "2026-12-22T11:47:43",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "12.21语文  \n1.复习园地八，在**日积月累**写一则祝福语，**注意格式**。  \n2.错字重注。3.准备听写"
+      ],
+      "images": [
+        "files/01_图片.jpg",
+        "files/02_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-12-21 15:49:37"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-12-21 15:49:37"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgtu4+d11qWtxDybeXDuNylQ==",
+          "time": "2026-12-21 15:49:37",
+          "sender": "沈佳敏",
+          "text": "12.21语文  \n1.复习园地八，在**日积月累**写一则祝福语，**注意格式**。  \n2.错字重注。[图片消息](mediaId=@lQDPKeZSN9x2p23NA47NBLyw5Y7Gzb4_NOYK94MueElaAA)3.准备听写[图片消息](mediaId=@lQDPKIReK7hHwI3NBebNCZWwzjxjqcred28K92d_7Z34AA)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-12-21 15:49:37"
+            },
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-12-21 15:49:37"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：12.21数学反馈.pdf）",
+        "（12.21数学反馈.pdf 提取）\n12 月 21 日数学反馈\n★学习内容：讲解《周末加油包》、《课堂小练 12.21》\n★回家任务：\n①说加油包、课堂小练上的错题。（学习孔嘉禾同学的答题习惯，见下图）\n②口算练习（8）没达到80题的，明天重测。自主练习进位加法。\n③读题《作业本》P65、66.",
+        "（文件：课堂小练（12.21）.pdf）",
+        "（课堂小练（12.21）.pdf 提取）\n课堂小练（12.21）\n班级： 姓名： 学号：\n1.一共有多少个球？用不同方法计算。\n2.她原来有多少元？\n3.小\nɡǒu\n狗\npái\n排在第 10，小\nmāo\n猫排在第 16，它们之间有几只小\ndònɡ\n动\nwù\n物？\n画图： 列式：\n4.从前往后数，小明排第 4；从后往前数，小明排第 6，一共有几人？\n画图： 列式：\n5.\njiāo\n交\nhuàn\n换一个气球，使两人手中气球上的数之\n和\nxiānɡ\n相\nděnɡ\n等。\nyīnɡ\n应交换的两个气球是（ ）和\n（ ）。\n6.小米在做一\ndào\n道加法计算时，把其中一个加数8\nwù\n误\nchāo\n抄成了6，算出的\njié\n结\nɡuǒ\n果是16，\nzhènɡ\n正\nquè\n确的结果是（ ）。\n7."
+      ],
+      "images": [
+        "files/03_图片.png",
+        "files/04_图片.png"
+      ],
+      "attachments": [
+        {
+          "path": "files/03_图片.png",
+          "name": "图片.png",
+          "kind": "image",
+          "time": "2026-12-21 15:14:14"
+        },
+        {
+          "path": "files/04_图片.png",
+          "name": "图片.png",
+          "kind": "image",
+          "time": "2026-12-21 15:14:14"
+        },
+        {
+          "path": "files/05_12.21数学反馈.pdf",
+          "name": "12.21数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-12-21 15:38:33",
+          "extracted": true
+        },
+        {
+          "path": "files/09_课堂小练（12.21）.pdf",
+          "name": "课堂小练（12.21）.pdf",
+          "kind": "pdf",
+          "time": "2026-12-21 18:06:14",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgyEHk12F//HsclQ4NIn2Ovw==",
+          "time": "2026-12-21 15:14:14",
+          "sender": "章旦旦",
+          "text": "[图片消息](mediaId=$iwEcAqNwbmcDAQTRAJEF0QOyBrB3Zxv3OBtbDwr3exwGG-8AB9IiSk9wCAAJomltCgEL0Rha)",
+          "resources": [
+            {
+              "path": "files/03_图片.png",
+              "name": "图片.png",
+              "kind": "image",
+              "time": "2026-12-21 15:14:14"
+            },
+            {
+              "path": "files/04_图片.png",
+              "name": "图片.png",
+              "kind": "image",
+              "time": "2026-12-21 15:14:14"
+            }
+          ]
+        },
+        {
+          "messageId": "msgo711HokvuuGWkPBQaXy4Iw==",
+          "time": "2026-12-21 15:38:33",
+          "sender": "章旦旦",
+          "text": "[文件] 12.21数学反馈.pdf fileId: b9Y4gmKWradA4yY0HLlYokom8GXn6lpz",
+          "resources": [
+            {
+              "path": "files/05_12.21数学反馈.pdf",
+              "name": "12.21数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-12-21 15:38:33",
+              "extracted": true
+            }
+          ]
+        },
+        {
+          "messageId": "msgTqqhXhTvglZNBA2Fr1TJ+g==",
+          "time": "2026-12-21 18:06:14",
+          "sender": "章旦旦",
+          "text": "[文件] 课堂小练（12.21）.pdf fileId: P0MALyR8kNwmOya2SRby1pk4J3bzYmDO",
+          "resources": [
+            {
+              "path": "files/09_课堂小练（12.21）.pdf",
+              "name": "课堂小练（12.21）.pdf",
+              "kind": "pdf",
+              "time": "2026-12-21 18:06:14",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

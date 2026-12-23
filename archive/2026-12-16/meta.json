@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-16",
+  "collectedAt": "2026-12-16T17:08:30",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "（文件：七单元复习.pptx）",
+        "（附件 七单元复习.pptx，见 files/01_七单元复习.pptx）",
+        "12.16  \n1.错词重听，家长签字2.利用PPT、语文书复习七单元，明天进行课堂练习。  \n3.七彩星期三周末完成，下周一上交。"
+      ],
+      "images": [
+        "files/02_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_七单元复习.pptx",
+          "name": "七单元复习.pptx",
+          "kind": "other",
+          "time": "2026-12-16 15:03:15"
+        },
+        {
+          "path": "files/02_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-12-16 15:03:19"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgBnakgBIprC72PzVQK11rTw==",
+          "time": "2026-12-16 15:03:15",
+          "sender": "沈佳敏",
+          "text": "[文件] 七单元复习.pptx fileId: bva6QBXJwROAMyPpfpB9y6lrVn4qY5Pr",
+          "resources": [
+            {
+              "path": "files/01_七单元复习.pptx",
+              "name": "七单元复习.pptx",
+              "kind": "other",
+              "time": "2026-12-16 15:03:15"
+            }
+          ]
+        },
+        {
+          "messageId": "msgKN5i90PKM2c4IIhLuMoKmA==",
+          "time": "2026-12-16 15:03:19",
+          "sender": "沈佳敏",
+          "text": "12.16  \n1.错词重听，家长签字[图片消息](mediaId=@lQDPJw2VwZ0uBaXNA47NBLywq95dfeyPngUK8Omvui3AAA)2.利用PPT、语文书复习七单元，明天进行课堂练习。  \n3.七彩星期三周末完成，下周一上交。",
+          "resources": [
+            {
+              "path": "files/02_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-12-16 15:03:19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：12.16数学反馈.pdf）",
+        "（12.16数学反馈.pdf 提取）\n12 月 16 日数学反馈\n★学习内容：《数学书》p94-95练一练\n1.易错题：\n2. 《课作》p61、62\n★回家任务：\n1.说《课作本》P61 第1、2 题的发现和错题；说《书》p95“思考题”思路。\n2.口答《口算大闯关》P33，分列计时，自主练习进位口算。\n发现：交换两个加\n数的位置，和不变。\n发现：第一个加数不\n变，第二个加数依次\n+1，和依次+1。\n发现：第一个加数依次\n-1，第二个加数不变，\n和依次-1。"
+      ],
+      "images": [],
+      "attachments": [
+        {
+          "path": "files/03_12.16数学反馈.pdf",
+          "name": "12.16数学反馈.pdf",
+          "kind": "pdf",
+          "time": "2026-12-16 16:52:20",
+          "extracted": true
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgZQRQeUobNJWOyPuA5gVwvA==",
+          "time": "2026-12-16 16:52:20",
+          "sender": "章旦旦",
+          "text": "[文件] 12.16数学反馈.pdf fileId: y20BglGWOX0Aq63YipxpNOvAVA7depqY",
+          "resources": [
+            {
+              "path": "files/03_12.16数学反馈.pdf",
+              "name": "12.16数学反馈.pdf",
+              "kind": "pdf",
+              "time": "2026-12-16 16:52:20",
+              "extracted": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

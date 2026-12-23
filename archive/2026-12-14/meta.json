@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-14",
+  "collectedAt": "2026-12-14T17:22:30",
+  "teachers": [
+    {
+      "subject": "语文",
+      "teacher": "沈佳敏",
+      "texts": [
+        "12.14  \n1.复习《比尾巴》背诵签字  \n2.预习《乌鸦喝水》  \n3.订正写字考级纸  \n周五进行了模拟考级，给孩子们进行了初定级，最高四级，没有打🌟的汉字回家修改明天上交（书写痕迹偏淡的孩子家长关注一下，如果是铅笔的问题要及时换更合适的铅笔）"
+      ],
+      "images": [
+        "files/01_图片.jpg"
+      ],
+      "attachments": [
+        {
+          "path": "files/01_图片.jpg",
+          "name": "图片.jpg",
+          "kind": "image",
+          "time": "2026-12-14 15:54:20"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgsfXX+fr52wl4JYskkLImgQ==",
+          "time": "2026-12-14 15:54:20",
+          "sender": "沈佳敏",
+          "text": "12.14  \n1.复习《比尾巴》背诵签字  \n2.预习《乌鸦喝水》  \n3.订正写字考级纸  \n周五进行了模拟考级，给孩子们进行了初定级，最高四级，没有打🌟的汉字回家修改明天上交（书写痕迹偏淡的孩子家长关注一下，如果是铅笔的问题要及时换更合适的铅笔）[图片消息](mediaId=@lQDPJx9-hKzhDR3NCKXNDYCwdx7KnLZPNd4K7oEe05MXAA)",
+          "resources": [
+            {
+              "path": "files/01_图片.jpg",
+              "name": "图片.jpg",
+              "kind": "image",
+              "time": "2026-12-14 15:54:20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "数学",
+      "teacher": "章旦旦",
+      "texts": [
+        "（文件：12.14数学反馈107.pdf）",
+        "（12.14数学反馈107.pdf 提取）\n12 月 14 日数学反馈\n★学习内容：复习巩固\n1.讲解《周末加油包》\n2.做《课堂小练》+讲解\n★回家任务：\n①口算纸（7），没到 80 题的明天重测。\n②讲《周末加油包》、《课堂小练》的错题。",
+        "（文件：课堂小练（12.14）.pdf）",
+        "（课堂小练（12.14）.pdf 提取）\n课堂小练（12.14）\n班级： 姓名： 学号：\n1.在□里填上合适的数。\n2.□最大能填几。\n7+□<13 6+□<12 9+□<8+7 8+□<18-2 □-3<9+6\n3.□最小能填几。\n8+□>15 □-3>12 7+8<□+9 8+□>15-2 7+7<□-4\n4.同学们\npái\n排\nduì\n队\nzuò\n做\ncāo\n操，天天\nqián\n前面有9人，\nhòu\n后面5人，\nzhè\n这\nliè\n列\nduì\n队\nwǔ\n伍一\nɡònɡ\n共有几人？\n列算式：\n5.同学们\npái\n排\nduì\n队\nzuò\n做\ncāo\n操，从\nqián\n前\nwǎnɡ\n往\nhòu\n后\nshù\n数可可是\ndì\n第8个，从\nhòu\n后\nwǎnɡ\n往\nqián\n前\nshù\n数可可是\ndì\n第7个。\nzhè\n这\nliè\n列\nduì\n队\nwǔ\n伍一\nɡònɡ\n共有几人？\n列算式：\n6.同学们\npái\n排\nduì\n队\nzuò\n做\ncāo\n操，小星排\ndì\n第10个，小雨排\ndì\n第17个，他俩人之间有几人？\n列算式：\n7.今天的\nzhí\n值日生是11号到16号，今天有几人值日？\n列算式：\n8.\n一算：\n二比：\n三答：",
+        "今天口算有些糟糕，刚学“进位加”，得适当加练才能提高速度哦。没达到80题明天重测，如果还过不了关后天再重测哦[握手][握手][握手]"
+      ],
+      "images": [
+        "files/04_图片.png",
+        "files/05_图片.png"
+      ],
+      "attachments": [
+        {
+          "path": "files/02_12.14数学反馈107.pdf",
+          "name": "12.14数学反馈107.pdf",
+          "kind": "pdf",
+          "time": "2026-12-14 15:59:00",
+          "extracted": true
+        },
+        {
+          "path": "files/03_课堂小练（12.14）.pdf",
+          "name": "课堂小练（12.14）.pdf",
+          "kind": "pdf",
+          "time": "2026-12-14 15:59:14",
+          "extracted": true
+        },
+        {
+          "path": "files/04_图片.png",
+          "name": "图片.png",
+          "kind": "image",
+          "time": "2026-12-14 16:01:16"
+        },
+        {
+          "path": "files/05_图片.png",
+          "name": "图片.png",
+          "kind": "image",
+          "time": "2026-12-14 16:01:16"
+        }
+      ],
+      "messages": [
+        {
+          "messageId": "msgBXNO0Ogc3jscnDE7XuVUTw==",
+          "time": "2026-12-14 15:59:00",
+          "sender": "章旦旦",
+          "text": "[文件] 12.14数学反馈107.pdf fileId: ndMj49yWj2jaxBZps91AM0wMW3pmz5aA",
+          "resources": [
+            {
+              "path": "files/02_12.14数学反馈107.pdf",
+              "name": "12.14数学反馈107.pdf",
+              "kind": "pdf",
+              "time": "2026-12-14 15:59:00",
+              "extracted": true
+            }
+          ]
+        },
+        {
+          "messageId": "msgZTwQ3hvdKtIx+Y6E/4RwFA==",
+          "time": "2026-12-14 15:59:14",
+          "sender": "章旦旦",
+          "text": "[文件] 课堂小练（12.14）.pdf fileId: vNG4YZ7JnlOR507dTQ3prZkNW2LD0oRE",
+          "resources": [
+            {
+              "path": "files/03_课堂小练（12.14）.pdf",
+              "name": "课堂小练（12.14）.pdf",
+              "kind": "pdf",
+              "time": "2026-12-14 15:59:14",
+              "extracted": true
+            }
+          ]
+        },
+        {
+          "messageId": "msgXl2xRgHDOWG9hi/wkdxeAg==",
+          "time": "2026-12-14 16:01:16",
+          "sender": "章旦旦",
+          "text": "[图片消息](mediaId=$iwEcAqNwbmcDAQRLBdEDsgaw7bxl0TMVvCgK7oK_52I7AAfSIkpPcAgACaJpbQoBC9ETrw)",
+          "resources": [
+            {
+              "path": "files/04_图片.png",
+              "name": "图片.png",
+              "kind": "image",
+              "time": "2026-12-14 16:01:16"
+            },
+            {
+              "path": "files/05_图片.png",
+              "name": "图片.png",
+              "kind": "image",
+              "time": "2026-12-14 16:01:16"
+            }
+          ]
+        },
+        {
+          "messageId": "msg6ImEFhFF6Mx7p1LruRmZuQ==",
+          "time": "2026-12-14 16:09:06",
+          "sender": "章旦旦",
+          "text": "今天口算有些糟糕，刚学“进位加”，得适当加练才能提高速度哦。没达到80题明天重测，如果还过不了关后天再重测哦[握手][握手][握手]",
+          "resources": []
+        }
+      ]
+    }
+  ]
+}
