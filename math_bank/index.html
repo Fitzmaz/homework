@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小数本 · 数学题型库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f4;color:#1e3432;font:15px/1.7 -apple-system,"PingFang SC",sans-serif}header{background:white;border-bottom:1px solid #dee6e1}nav,main{max-width:1180px;margin:auto;padding:0 28px}nav,.bar,.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}nav{min-height:78px}b.logo{font-size:20px;margin-right:auto;display:flex;align-items:center;gap:12px}i{font-style:normal;color:white;background:#116657;border-radius:12px;font:bold 24px/40px Georgia;text-align:center;width:40px}button,input,select{font:inherit;border-radius:10px;border:1px solid #dbe4df;background:white;color:inherit;padding:9px 15px;cursor:pointer}input{min-width:0;cursor:text;flex:1}button:hover,a:hover{background:#e1eee7}button.on,.primary{background:#116657;color:white;border-color:#116657}.primary:hover{background:#084d41}nav button{border-color:transparent}main{padding-top:32px;padding-bottom:70px}.grid{display:grid;grid-template-columns:340px 1fr;gap:22px;margin-top:20px;align-items:start}aside,article{background:white;border:1px solid #dee6e1;border-radius:18px;overflow:hidden}aside .bar{padding:16px}select{max-width:100%}#list{max-height:66vh;overflow:auto;padding:0 10px 10px}#list button{width:100%;display:block;text-align:left;border:0;padding:13px;margin:2px 0}#list .active{background:#e4f2eb;color:#0a5d4e;box-shadow:inset 3px 0 #15806b}small,.muted{display:block;color:#637873;font-size:13px}article{padding:28px 32px}h1,h2,h3,p{margin:0}h1{font-size:26px}h2{font-size:25px;margin:12px 0 18px}h3{font-size:15px;margin:20px 0 5px}.tag,a{font-size:13px;background:#eef4f1;color:#116657;border-radius:7px;padding:4px 9px;text-decoration:none;display:inline-block}.amber{background:#fff2d7;color:#94590d}.box{background:#f5f8f5;border-radius:14px;padding:19px 22px;font-size:19px}.box small{margin-bottom:8px}summary{color:#116657;font-size:14px;cursor:pointer}details{margin-top:10px;font-size:16px}.line{margin-top:24px;padding-top:20px;border-top:1px solid #e4eae6}.end{margin-left:auto}.empty{padding:48px 20px;text-align:center}a{margin:3px}#paper li{margin:16px 0;font-size:18px}.print{display:none}#notice{color:#925111}
+@media(max-width:800px){nav,main{padding:15px}b.logo{width:100%}nav button{padding:6px}article{padding:18px}.grid{grid-template-columns:1fr}#list{max-height:190px}}
+@media print{body,main,.grid,article,#paper{background:white;display:block;padding:0;border:0;overflow:visible}header,aside,main>:not(.grid),article>:not(#paper),#paper .bar,#paper details{display:none}.print{display:block}#paper li{margin:38px 0;break-inside:avoid}#paper .answers{break-before:page}}
+</style>
+<header><nav><b class="logo"><i>±</i>数学题型库</b><span id="total"></span></nav></header>
+<main><h1>选题练习</h1><p class="muted">选择题型，先试做例题，再生成一组练习。</p><p id="notice" role="status"></p>
+<div class="bar" style="margin-top:16px"><select id="book" aria-label="教材册次"><option value="">全部册次</option></select><select id="unit" aria-label="教材单元"><option value="">全部单元</option></select></div>
+<div class="grid"><aside><div class="bar"><input id="search" placeholder="搜索题型、解法或编号" aria-label="搜索"><select id="category" aria-label="分类"></select></div><div id="list"></div></aside><article id="card"></article></div></main>
+<script>
+const $=id=>document.getElementById(id), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const rows=/*BANK_DATA*/null
+let current,shown,selected
+window.onunhandledrejection=e=>$('notice').textContent=e.reason.message
+function load(){
+ const byBook=new Map(rows.filter(r=>r.book).map(r=>[r.book,r.location.split(' · ')[0]]))
+ for(const [id,name] of [...byBook].sort())$('book').add(new Option(name,id))
+ if(rows.some(r=>!r.book))$('book').add(new Option('未归类','none'))
+ $('book').onchange=()=>{
+  const id=$('book').value
+  $('unit').replaceChildren(new Option('全部单元',''))
+  const units=new Map(rows.filter(r=>r.book===id).map(r=>[r.section,r.location.split(' · ')[1]]))
+  for(const [key,name] of [...units].sort((a,b)=>a[0].localeCompare(b[0],'en',{numeric:true})))$('unit').add(new Option(name,key))
+  $('unit').disabled=!units.size
+  filter()
+ }
+ $('unit').onchange=filter
+ $('unit').disabled=true
+ $('total').textContent=rows.length+' 类题型'
+ $('category').innerHTML='<option value="">全部分类</option>'+[...new Set(rows.map(r=>r.group))].map(g=>'<option>'+esc(g)+'</option>').join('')
+ filter()
+}
+function practice(code,count){
+ const pool=[...(current.practice||[])]
+ if(pool.length<count)throw Error('此题型尚未配置变式模板')
+ return Array.from({length:count},()=>pool.splice(Math.floor(Math.random()*pool.length),1)[0])
+}
+function filter(){
+ shown=rows.filter(r=>(!$('book').value||$('book').value===(r.book||'none'))&&
+ (!$('unit').value||r.section===$('unit').value)&&(!$('category').value||r.group===$('category').value)&&[r.code,r.location,...r.fields].join(' ').toLowerCase().includes($('search').value.trim().toLowerCase()))
+ current=shown.find(r=>r.code===selected)||shown[0]
+ selected=current?.code
+ $('list').innerHTML=shown.map((r,i)=>'<button data-i="'+i+'" class="'+(current===r?'active':'')+'"><small>'+esc(r.group)+' · '+esc(r.code)+'</small><strong>'+esc(r.fields[0])+'</strong></button>').join('')
+ render()
+}
+function render(){
+ $('notice').textContent=''
+ if(!current){$('card').innerHTML='<div class="empty">'+(rows.length?'未找到匹配的题型':'暂时没有已发布的题型')+'</div>';return}
+ const [name,method,risk,q,a]=current.fields.map(esc)
+ $('card').innerHTML=`<span class="tag">${esc(current.group)} · ${esc(current.code)}</span> <small>${esc(current.location)}</small><h2>${name}</h2>
+ <div class="box"><small>例题</small>${q}<details><summary>查看答案</summary>${a}</details></div>
+ <div><h3>怎么想</h3>${method}<h3>容易出错的地方</h3>${risk}</div>
+ ${current.practice.length?'<div class="line"><select id="count" aria-label="题量"><option value="1">1 题</option><option value="3" selected>3 题</option><option value="5">5 题</option></select><button class="primary" id="make">出相似题</button></div>':''}
+ <section id="paper"></section>`
+}
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('button');if(!b)return
+ if(b.dataset.i!=null){selected=shown[b.dataset.i].code;filter();return}
+ if(b.id==='make'){
+ let item=current,qs=practice(item.code,+$('count').value)
+ if(item!==current)return
+ let answers=qs.map(x=>'<li>'+esc(x[1])+'</li>').join('')
+ $('paper').innerHTML='<h2 class="print">'+esc(item.fields[0])+' · 练习单</h2><div class="print">姓名 __________　日期 __________</div><ol>'+qs.map(x=>'<li>'+esc(x[0])+'</li>').join('')+'</ol><details><summary>核对答案</summary><ol>'+answers+'</ol></details><div class="bar"><button onclick="window.print()">打印练习</button><label><input type="checkbox" onchange="$(\'answers\').hidden=!this.checked"> 另附答案页</label></div><div id="answers" hidden><div class="print answers">参考答案<ol>'+answers+'</ol></div></div>'
+ $('paper').scrollIntoView({block:'nearest'})
+ }
+})
+$('search').oninput=$('category').onchange=filter
+load()
+</script></html>

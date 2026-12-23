@@ -1,0 +1,151 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小数本 · 数学题型库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f4;color:#1e3432;font:15px/1.7 -apple-system,"PingFang SC",sans-serif}header{background:white;border-bottom:1px solid #dee6e1}nav,main{max-width:1180px;margin:auto;padding:0 28px}nav,.bar,.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}nav{min-height:78px}b.logo{font-size:20px;margin-right:auto;display:flex;align-items:center;gap:12px}i{font-style:normal;color:white;background:#116657;border-radius:12px;font:bold 24px/40px Georgia;text-align:center;width:40px}button,input,select{font:inherit;border-radius:10px;border:1px solid #dbe4df;background:white;color:inherit;padding:9px 15px;cursor:pointer}input{min-width:0;cursor:text;flex:1}button:hover,a:hover{background:#e1eee7}button.on,.primary{background:#116657;color:white;border-color:#116657}.primary:hover{background:#084d41}nav button{border-color:transparent}main{padding-top:32px;padding-bottom:70px}.grid{display:grid;grid-template-columns:340px 1fr;gap:22px;margin-top:20px;align-items:start}aside,article{background:white;border:1px solid #dee6e1;border-radius:18px;overflow:hidden}aside .bar{padding:16px}select{max-width:100%}#list{max-height:66vh;overflow:auto;padding:0 10px 10px}#list button{width:100%;display:block;text-align:left;border:0;padding:13px;margin:2px 0}#list .active{background:#e4f2eb;color:#0a5d4e;box-shadow:inset 3px 0 #15806b}small,.muted{display:block;color:#637873;font-size:13px}article{padding:28px 32px}h1,h2,h3,p{margin:0}h1{font-size:26px}h2{font-size:25px;margin:12px 0 18px}h3{font-size:15px;margin:20px 0 5px}.tag,a{font-size:13px;background:#eef4f1;color:#116657;border-radius:7px;padding:4px 9px;text-decoration:none;display:inline-block}.amber{background:#fff2d7;color:#94590d}.box{background:#f5f8f5;border-radius:14px;padding:19px 22px;font-size:19px}.box small{margin-bottom:8px}summary{color:#116657;font-size:14px;cursor:pointer}details{margin-top:10px;font-size:16px}.line{margin-top:24px;padding-top:20px;border-top:1px solid #e4eae6}.end{margin-left:auto}.empty{padding:48px 20px;text-align:center}a{margin:3px}#paper li{margin:16px 0;font-size:18px}.print{display:none}#notice{color:#925111}
+@media(max-width:800px){nav,main{padding:15px}b.logo{width:100%}nav button{padding:6px}article{padding:18px}.grid{grid-template-columns:1fr}#list{max-height:190px}}
+@media print{body,main,.grid,article,#paper{background:white;display:block;padding:0;border:0;overflow:visible}header,aside,main>:not(.grid),article>:not(#paper),#paper .bar,#paper details{display:none}.print{display:block}#paper li{margin:38px 0;break-inside:avoid}#paper .answers{break-before:page}}
+#picker{margin-top:16px;padding:14px 18px;border:1px solid #cee3da;background:#eaf4ee;border-radius:14px}
+#picker .bar{margin-bottom:5px}#assignment{margin-top:18px}
+</style>
+<header><nav><b class="logo"><i>±</i>本机审核</b><span id="tabs"></span></nav></header>
+<main><div class="bar"><h1 id="heading"></h1><button class="end primary" id="recognize">识别新增 PDF</button><a href="/preview" target="_blank">预览正式题库 ↗</a><button id="publish">审核完成，推送到 GitHub</button></div>
+<small id="origin"></small>
+<p class="muted" id="hint"></p><p id="notice" role="status"></p>
+<section id="picker" hidden>
+ <div class="bar"><strong>连续归类 · 人教版</strong>
+ <select aria-label="教材册次" id="book"></select>
+ <select aria-label="单元或专题" id="unit"></select>
+ <button id="resetPicker">重置选择</button></div>
+ <small>切换题目时保留选择。只有点击「通过并入库」或「保存归类」才会应用到当前题型。</small>
+</section>
+<div class="grid"><aside><div class="bar"><input id="search" placeholder="搜索题型、解法或编号" aria-label="搜索"><select id="category" aria-label="分类"></select></div><div id="list"></div></aside><article id="card"></article></div></main>
+<script>
+const $=id=>document.getElementById(id), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const labels={pending:'待审核',approved:'已通过',rejected:'已退回'}
+let rows=[],mode='pending',selected,shown=[],current,data
+async function api(path,obj){
+ let response=await fetch(path,obj?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(obj)}:{})
+ let result=await response.json()
+ if(!response.ok)throw Error(result)
+ return result
+}
+window.onunhandledrejection=e=>$('notice').textContent=e.reason.message
+async function load(){
+ data=await api('/cards')
+ if(!data.books)throw Error('审核程序已更新。请关闭原审核终端并重新打开「识别与审核.command」。')
+ rows=data.rows.sort((a,b)=>(b.refs.at(-1)?.[0]||'').localeCompare(a.refs.at(-1)?.[0]||''))
+ $('origin').textContent='发布目标 · '+(data.remote||'请配置 GitHub origin')+' · main /docs'
+ $('recognize').disabled=!data.missing.length
+ $('recognize').textContent='识别新增 PDF（'+data.missing.length+'）'
+ let cat=$('category').value
+ $('category').innerHTML='<option value="">全部分类</option>'+[...new Set(rows.map(r=>r.group))].map(g=>'<option>'+esc(g)+'</option>').join('')
+ $('category').value=cat
+ $('tabs').innerHTML=Object.entries(labels).map(([k,v])=>'<button data-mode="'+k+'" class="'+(mode===k?'on':'')+'">'+v+'　'+rows.filter(r=>r.status===k).length+'</button>').join(' ')
+ $('heading').textContent=labels[mode]
+ $('picker').hidden=mode==='rejected'
+ if(!$('book').options.length)mountPicker()
+ $('hint').textContent=({pending:'逐项核对例题、解法和原始反馈。通过后才能出相似题。',approved:'仅已通过的版本会发布。',rejected:'已退回的版本不会进入正式题库，可重新送审。'})[mode]
+ filter()
+}
+function filter(){
+ shown=rows.filter(r=>r.status===mode&&(!$('category').value||r.group===$('category').value)&&[r.code,...r.fields].join(' ').toLowerCase().includes($('search').value.trim().toLowerCase()))
+ current=shown.find(r=>r.code===selected)||shown[0]
+ selected=current?.code
+ $('list').innerHTML=shown.map((r,i)=>'<button data-i="'+i+'" class="'+(current===r?'active':'')+'"><small>'+esc(r.group)+' · '+esc(r.code)+(r.section?' · 已归类':' · 未归类')+'　'+esc(r.refs.at(-1)?.[0]||'')+'</small><strong>'+esc(r.fields[0])+'</strong></button>').join('')
+ render()
+}
+function mountPicker(){
+ const book=$('book'),unit=$('unit')
+ book.add(new Option('保留原归类',''))
+ for(const b of data.books)book.add(new Option(b.name,b.id))
+ function populate(){
+  unit.replaceChildren(new Option('请选择单元或专题',''))
+  const chosen=data.books.find(b=>b.id===book.value)
+  for(const s of chosen?.sections||[])unit.add(new Option(s.name,s.id))
+  unit.disabled=!chosen
+  updateAssignment()
+ }
+ book.onchange=populate
+ unit.onchange=updateAssignment
+ $('resetPicker').onclick=()=>{book.value='';populate()}
+ populate()
+}
+function sectionLabel(id){
+ for(const book of data.books){
+  const section=book.sections.find(s=>s.id===id)
+  if(section)return book.name+' · '+section.name
+ }
+ return '未归类'
+}
+function updateAssignment(){
+ if(!$('assignment')||!current)return
+ const unit=$('unit').value
+ $('saved').textContent='当前归类　'+sectionLabel(current.section)
+ $('target').textContent=unit&&unit!==current.section?'将归入　'+sectionLabel(unit):''
+ if(mode==='approved'){
+  $('assign').disabled=!unit||unit===current.section
+  $('clearSection').hidden=!current.section
+ }
+}
+function render(){
+ let r=current
+ if(!r){$('card').innerHTML='<div class="empty">'+(mode==='approved'&&!rows.some(x=>x.status===mode)?'还没有已通过的题型。<br><button data-mode="pending">前往审核</button>':'当前没有匹配的题型')+'</div>';return}
+ let [name,method,risk,q,a]=r.fields.map(esc),pending=mode==='pending',old=rows.find(x=>x.status==='approved'&&x.code===r.code)
+ let refs=r.refs.slice().reverse().map(([date,h,p])=>'<a target="_blank" rel="noopener" href="/pdf/'+h+'#page='+p+'">'+esc(date)+' · 第 '+esc(p)+' 页 ↗</a>').join('')
+ $('card').innerHTML=`<div class="bar"><span class="tag ${pending?'amber':''}">${pending?(old?'变更待审':'新题型待审'):labels[mode]}</span><small>${esc(r.group)} / ${esc(r.code)}</small></div>
+ <h2>${name}</h2><div class="box"><small>自编例题</small>${q}<details ${pending?'open':''}><summary>参考答案</summary>${a}</details></div>
+ <div><h3>怎么想</h3>${method}<h3>容易出错的地方</h3>${risk}</div>
+ <div><h3>原始反馈 · ${r.refs.length} 页</h3>${refs||'原件已移出归档'}</div>
+ ${pending&&old?'<details><summary>对照已通过版本</summary>'+old.fields.map(esc).join('<br>')+'<br>来源 '+old.refs.map(x=>esc(x[0])+' p.'+esc(x[2])).join('、')+'</details>':''}
+ ${mode==='rejected'?'':'<div id="assignment"><small id="saved"></small><strong id="target"></strong>'+(pending?'':'<div class="bar"><button data-action="classify" id="assign">保存归类</button><button id="clearSection" data-action="clear">清除此题归类</button></div>')+'</div>'}
+ <div class="line">${pending?'<button data-action="rejected">退回</button><button class="primary end" data-action="approved">通过并入库 →</button>':mode==='approved'?'<button class="end" data-action="undo">撤回审核</button>':'<button data-action="undo">重新送审</button>'}</div><section id="paper"></section>`
+ updateAssignment()
+}
+document.addEventListener('click',async e=>{
+ let b=e.target.closest('button');if(!b)return
+ $('notice').textContent=''
+ let {mode:m,i,action}=b.dataset
+ if(m){mode=m;selected=null;$('category').value=$('search').value='';await load();return}
+ if(i!=null){selected=shown[+i].code;filter();return}
+ if(action){
+ if(action==='undo'&&mode==='approved'&&!confirm('撤回后此题型将离开正式题库，确定吗？'))return
+ const clear=action==='clear'
+ if(clear){
+  if(!confirm('清除当前题型的教材归类？其他题型不受影响。'))return
+  action='classify'
+ }
+ const saving=!clear&&['classify','approved'].includes(action)
+ if(saving&&$('book').value&&!$('unit').value){$('notice').textContent='请选择单元或专题';$('unit').focus();return}
+ const section=clear?null:(saving&&$('unit').value||undefined)
+ if(action==='approved'&&current.section&&section&&current.section!==section&&
+    !confirm('此题已有归类，确认改为「'+sectionLabel(section)+'」？'))return
+ let item=current,idx=shown.indexOf(item)
+ b.disabled=true
+ try{await api('/review',{code:item.code,status:item.status,version:item.version,section,action})
+ selected=action==='classify'?item.code:(shown[idx+1]||shown[idx-1])?.code
+ await load();$('notice').textContent=item.fields[0]+({classify:' 已保存归类',approved:' 已入库',rejected:' 已退回',undo:' 已撤销审核'})[action]
+ }finally{b.disabled=false}
+ }
+ if(b.id==='recognize'){
+  if(!confirm('将新增反馈的页面交给 Codex 识别，仅生成待审候选。继续吗？'))return
+  const queue=data.missing
+  b.disabled=true
+  try{
+   for(const [i,id] of queue.entries()){
+    $('notice').textContent='正在识别 '+(i+1)+' / '+queue.length+'，请保持窗口开启'
+    await api('/recognize',{id})
+   }
+   $('notice').textContent='识别完成，请审核候选题型。'
+  }finally{mode='pending';selected=null;$('search').value=$('category').value='';await load()}
+ }
+ if(b.id==='publish'){
+  if(!data.remote)throw Error('请先配置 GitHub origin')
+  if(!confirm('将 '+rows.filter(r=>r.status==='approved').length+' 类已通过题型发布到 '+data.remote+' 的 main/docs，继续吗？'))return
+  b.disabled=true
+  try{$('notice').textContent='正在推送…';$('notice').textContent=await api('/publish',{remote:data.remote,revision:data.revision})}
+  finally{b.disabled=false}
+ }
+})
+$('search').oninput=$('category').onchange=filter
+load()
+</script></html>

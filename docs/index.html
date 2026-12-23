@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小数本 · 数学题型库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f4;color:#1e3432;font:15px/1.7 -apple-system,"PingFang SC",sans-serif}header{background:white;border-bottom:1px solid #dee6e1}nav,main{max-width:1180px;margin:auto;padding:0 28px}nav,.bar,.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}nav{min-height:78px}b.logo{font-size:20px;margin-right:auto;display:flex;align-items:center;gap:12px}i{font-style:normal;color:white;background:#116657;border-radius:12px;font:bold 24px/40px Georgia;text-align:center;width:40px}button,input,select{font:inherit;border-radius:10px;border:1px solid #dbe4df;background:white;color:inherit;padding:9px 15px;cursor:pointer}input{min-width:0;cursor:text;flex:1}button:hover,a:hover{background:#e1eee7}button.on,.primary{background:#116657;color:white;border-color:#116657}.primary:hover{background:#084d41}nav button{border-color:transparent}main{padding-top:32px;padding-bottom:70px}.grid{display:grid;grid-template-columns:340px 1fr;gap:22px;margin-top:20px;align-items:start}aside,article{background:white;border:1px solid #dee6e1;border-radius:18px;overflow:hidden}aside .bar{padding:16px}select{max-width:100%}#list{max-height:66vh;overflow:auto;padding:0 10px 10px}#list button{width:100%;display:block;text-align:left;border:0;padding:13px;margin:2px 0}#list .active{background:#e4f2eb;color:#0a5d4e;box-shadow:inset 3px 0 #15806b}small,.muted{display:block;color:#637873;font-size:13px}article{padding:28px 32px}h1,h2,h3,p{margin:0}h1{font-size:26px}h2{font-size:25px;margin:12px 0 18px}h3{font-size:15px;margin:20px 0 5px}.tag,a{font-size:13px;background:#eef4f1;color:#116657;border-radius:7px;padding:4px 9px;text-decoration:none;display:inline-block}.amber{background:#fff2d7;color:#94590d}.box{background:#f5f8f5;border-radius:14px;padding:19px 22px;font-size:19px}.box small{margin-bottom:8px}summary{color:#116657;font-size:14px;cursor:pointer}details{margin-top:10px;font-size:16px}.line{margin-top:24px;padding-top:20px;border-top:1px solid #e4eae6}.end{margin-left:auto}.empty{padding:48px 20px;text-align:center}a{margin:3px}#paper li{margin:16px 0;font-size:18px}.print{display:none}#notice{color:#925111}
+@media(max-width:800px){nav,main{padding:15px}b.logo{width:100%}nav button{padding:6px}article{padding:18px}.grid{grid-template-columns:1fr}#list{max-height:190px}}
+@media print{body,main,.grid,article,#paper{background:white;display:block;padding:0;border:0;overflow:visible}header,aside,main>:not(.grid),article>:not(#paper),#paper .bar,#paper details{display:none}.print{display:block}#paper li{margin:38px 0;break-inside:avoid}#paper .answers{break-before:page}}
+</style>
+<header><nav><b class="logo"><i>±</i>数学题型库</b><span id="total"></span></nav></header>
+<main><h1>选题练习</h1><p class="muted">选择题型，先试做例题，再生成一组练习。</p><p id="notice" role="status"></p>
+<div class="bar" style="margin-top:16px"><select id="book" aria-label="教材册次"><option value="">全部册次</option></select><select id="unit" aria-label="教材单元"><option value="">全部单元</option></select></div>
+<div class="grid"><aside><div class="bar"><input id="search" placeholder="搜索题型、解法或编号" aria-label="搜索"><select id="category" aria-label="分类"></select></div><div id="list"></div></aside><article id="card"></article></div></main>
+<script>
+const $=id=>document.getElementById(id), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const rows=[{"book":"rjb/shuxue/xs1s_2024","section":"rjb/shuxue/xs1s_2024/u5","location":"一年级数学上册 · 第五单元 20以内的进位加法","code":"A5","group":"解决问题","fields":["够不够与还差多少","统一单位，算出需要量再与已有量比较","够用也包括刚好相等","每人一瓶，8 人有 6 瓶，够吗？","不够，还差 2 瓶"],"practice":[["3 人每人要一瓶水，现有 2 瓶。够吗？","不够，差 1 瓶"],["5 人每人要一瓶水，现有 3 瓶。够吗？","不够，差 2 瓶"],["7 人每人要一瓶水，现有 4 瓶。够吗？","不够，差 3 瓶"],["6 人每人要一瓶水，现有 5 瓶。够吗？","不够，差 1 瓶"],["8 人每人要一瓶水，现有 6 瓶。够吗？","不够，差 2 瓶"],["10 人每人要一瓶水，现有 7 瓶。够吗？","不够，差 3 瓶"]]},{"book":"rjb/shuxue/xs1s_2024","section":"rjb/shuxue/xs1s_2024/u5","location":"一年级数学上册 · 第五单元 20以内的进位加法","code":"A6","group":"解决问题","fields":["倒推原有数量","画出变化前后，已拿走的和剩下的合起来","看到“领走”就减容易错","领走 7 本，还剩 6 本，原来几本？","7＋6＝13 本"],"practice":[["送出 2 张卡片，还剩 1 张，原来有几张？","3"],["送出 3 张卡片，还剩 2 张，原来有几张？","5"],["送出 4 张卡片，还剩 3 张，原来有几张？","7"],["送出 5 张卡片，还剩 1 张，原来有几张？","6"],["送出 6 张卡片，还剩 2 张，原来有几张？","8"],["送出 7 张卡片，还剩 3 张，原来有几张？","10"]]},{"book":"rjb/shuxue/xs1s_2024","section":"rjb/shuxue/xs1s_2024/u4","location":"一年级数学上册 · 第四单元 11～20的认识","code":"N7","group":"数的认识","fields":["根据数位条件猜数","先确定已知数位，再按条件推另一位","看清谁比谁小","两位数个位是 6，十位比个位小 5，是多少？","16"],"practice":[["个位是 2，十位比个位小 1，这个两位数是多少？","12"],["个位是 3，十位比个位小 2，这个两位数是多少？","13"],["个位是 4，十位比个位小 3，这个两位数是多少？","14"],["个位是 5，十位比个位小 4，这个两位数是多少？","15"],["个位是 6，十位比个位小 5，这个两位数是多少？","16"],["个位是 7，十位比个位小 6，这个两位数是多少？","17"]]},{"book":"rjb/shuxue/xs1s_2024","section":"rjb/shuxue/xs1s_2024/u4","location":"一年级数学上册 · 第四单元 11～20的认识","code":"Q1","group":"排队与间隔","fields":["两端之间有几个","标出两个序号，划掉两端","两个端点都不算","第 5 和第 9 之间有几人？","9－5－1＝3 人"],"practice":[["第 1 人和第 5 人之间有几人？","3"],["第 2 人和第 7 人之间有几人？","4"],["第 3 人和第 9 人之间有几人？","5"],["第 4 人和第 8 人之间有几人？","3"],["第 5 人和第 10 人之间有几人？","4"],["第 6 人和第 12 人之间有几人？","5"]]},{"book":"rjb/shuxue/xs1s_2024","section":"rjb/shuxue/xs1s_2024/u4","location":"一年级数学上册 · 第四单元 11～20的认识","code":"Q2","group":"排队与间隔","fields":["从第几到第几共几个","列出序号，首尾都圈上","末减初只算了间隔","从第 5 页读到第 9 页，共几页？","9－5＋1＝5 页"],"practice":[["从第 1 页读到第 5 页，共读几页？","5"],["从第 2 页读到第 7 页，共读几页？","6"],["从第 3 页读到第 9 页，共读几页？","7"],["从第 4 页读到第 8 页，共读几页？","5"],["从第 5 页读到第 10 页，共读几页？","6"],["从第 6 页读到第 12 页，共读几页？","7"]]},{"book":"rjb/shuxue/xs1s_2024","section":"rjb/shuxue/xs1s_2024/u4","location":"一年级数学上册 · 第四单元 11～20的认识","code":"Q3","group":"排队与间隔","fields":["前后人数求总数","前面、自己、后面分三段","别漏了自己","前面 4 人，后面 6 人，共几人？","4＋1＋6＝11 人"],"practice":[["前面 2 人，后面 1 人，整队几人？","4"],["前面 3 人，后面 2 人，整队几人？","6"],["前面 4 人，后面 3 人，整队几人？","8"],["前面 5 人，后面 1 人，整队几人？","7"],["前面 6 人，后面 2 人，整队几人？","9"],["前面 7 人，后面 3 人，整队几人？","11"]]},{"book":"rjb/shuxue/xs1s_2024","section":"rjb/shuxue/xs1s_2024/u4","location":"一年级数学上册 · 第四单元 11～20的认识","code":"Q4","group":"排队与间隔","fields":["两头数名次求总数","画出同一个人，两头的名次相加再减 1","自己被数了两次","从前数第 4，从后数第 6，共几人？","4＋6－1＝9 人"],"practice":[["小林从前数第 2，从后数第 1，共几人？","2"],["小林从前数第 3，从后数第 2，共几人？","4"],["小林从前数第 4，从后数第 3，共几人？","6"],["小林从前数第 5，从后数第 1，共几人？","5"],["小林从前数第 6，从后数第 2，共几人？","7"],["小林从前数第 7，从后数第 3，共几人？","9"]]},{"book":"rjb/shuxue/xs1s_2024","section":"rjb/shuxue/xs1s_2024/u5","location":"一年级数学上册 · 第五单元 20以内的进位加法","code":"T10","group":"推理与规律","fields":["抄错减数求正确的差","用错误的差加上错写的减数，找回被减数，再重算","减数改小几，差反而要变大几","把减数 5 抄成 8，算得差是 9，正确的差是多少？","被减数是 9＋8＝17，正确的差是 17－5＝12"],"practice":[["把减数 2 抄成 4，算得差是 12，正确的差是多少？","14"],["把减数 3 抄成 5，算得差是 11，正确的差是多少？","13"],["把减数 4 抄成 6，算得差是 10，正确的差是多少？","12"],["把减数 5 抄成 7，算得差是 9，正确的差是多少？","11"],["把减数 6 抄成 8，算得差是 8，正确的差是多少？","10"],["把减数 7 抄成 9，算得差是 7，正确的差是多少？","9"]]},{"book":"rjb/shuxue/xs1s_2024","section":"rjb/shuxue/xs1s_2024/u5","location":"一年级数学上册 · 第五单元 20以内的进位加法","code":"T4","group":"推理与规律","fields":["抄错加数求正确的和","根据错式还原没看错的数，再换回正确数字","先看清哪一个数错了","把加数 6 看成 9，算得 14，正确和是多少？","14－9＋6＝11"],"practice":[["把加数 2 抄成 3，算得 8，正确的和是多少？","7"],["把加数 3 抄成 4，算得 9，正确的和是多少？","8"],["把加数 4 抄成 5，算得 10，正确的和是多少？","9"],["把加数 5 抄成 6，算得 11，正确的和是多少？","10"],["把加数 6 抄成 7，算得 12，正确的和是多少？","11"],["把加数 7 抄成 8，算得 13，正确的和是多少？","12"]]},{"book":"rjb/shuxue/xs1s_2024","section":"rjb/shuxue/xs1s_2024/u5","location":"一年级数学上册 · 第五单元 20以内的进位加法","code":"T6","group":"推理与规律","fields":["交换数字使两边相等","算两边的和，差的一半就是要交换的两个数之差","交换时两边的和都会改变","左边 8、5，右边 6、3，各换一个数使两边和相等，怎么换？","交换 8 和 6，或交换 5 和 3，两边都是 11"],"practice":[["左边 5、4，右边 3、2，两边各换一个数使和相等，怎么换？","交换 5 和 3，或 4 和 2，和都是 7"],["左边 6、5，右边 4、3，两边各换一个数使和相等，怎么换？","交换 6 和 4，或 5 和 3，和都是 9"],["左边 7、6，右边 5、4，两边各换一个数使和相等，怎么换？","交换 7 和 5，或 6 和 4，和都是 11"],["左边 8、7，右边 6、5，两边各换一个数使和相等，怎么换？","交换 8 和 6，或 7 和 5，和都是 13"],["左边 9、8，右边 7、6，两边各换一个数使和相等，怎么换？","交换 9 和 7，或 8 和 6，和都是 15"],["左边 10、9，右边 8、7，两边各换一个数使和相等，怎么换？","交换 10 和 8，或 9 和 7，和都是 17"]]},{"book":"rjb/shuxue/xs1s_2024","section":"rjb/shuxue/xs1s_2024/u5","location":"一年级数学上册 · 第五单元 20以内的进位加法","code":"T9","group":"推理与规律","fields":["抄错被减数求正确的差","用错写的被减数减去错误的差，找出没变的减数，再重算","被减数改小几，差也要变小几","把被减数 15 抄成 18，算得差是 11，正确的差是多少？","减数是 18－11＝7，正确的差是 15－7＝8"],"practice":[["把被减数 12 抄成 14，算得差是 10，正确的差是多少？","8"],["把被减数 13 抄成 15，算得差是 11，正确的差是多少？","9"],["把被减数 14 抄成 16，算得差是 12，正确的差是多少？","10"],["把被减数 15 抄成 17，算得差是 13，正确的差是多少？","11"],["把被减数 16 抄成 18，算得差是 14，正确的差是多少？","12"],["把被减数 17 抄成 19，算得差是 15，正确的差是多少？","13"]]}]
+let current,shown,selected
+window.onunhandledrejection=e=>$('notice').textContent=e.reason.message
+function load(){
+ const byBook=new Map(rows.filter(r=>r.book).map(r=>[r.book,r.location.split(' · ')[0]]))
+ for(const [id,name] of [...byBook].sort())$('book').add(new Option(name,id))
+ if(rows.some(r=>!r.book))$('book').add(new Option('未归类','none'))
+ $('book').onchange=()=>{
+  const id=$('book').value
+  $('unit').replaceChildren(new Option('全部单元',''))
+  const units=new Map(rows.filter(r=>r.book===id).map(r=>[r.section,r.location.split(' · ')[1]]))
+  for(const [key,name] of [...units].sort((a,b)=>a[0].localeCompare(b[0],'en',{numeric:true})))$('unit').add(new Option(name,key))
+  $('unit').disabled=!units.size
+  filter()
+ }
+ $('unit').onchange=filter
+ $('unit').disabled=true
+ $('total').textContent=rows.length+' 类题型'
+ $('category').innerHTML='<option value="">全部分类</option>'+[...new Set(rows.map(r=>r.group))].map(g=>'<option>'+esc(g)+'</option>').join('')
+ filter()
+}
+function practice(code,count){
+ const pool=[...(current.practice||[])]
+ if(pool.length<count)throw Error('此题型尚未配置变式模板')
+ return Array.from({length:count},()=>pool.splice(Math.floor(Math.random()*pool.length),1)[0])
+}
+function filter(){
+ shown=rows.filter(r=>(!$('book').value||$('book').value===(r.book||'none'))&&
+ (!$('unit').value||r.section===$('unit').value)&&(!$('category').value||r.group===$('category').value)&&[r.code,r.location,...r.fields].join(' ').toLowerCase().includes($('search').value.trim().toLowerCase()))
+ current=shown.find(r=>r.code===selected)||shown[0]
+ selected=current?.code
+ $('list').innerHTML=shown.map((r,i)=>'<button data-i="'+i+'" class="'+(current===r?'active':'')+'"><small>'+esc(r.group)+' · '+esc(r.code)+'</small><strong>'+esc(r.fields[0])+'</strong></button>').join('')
+ render()
+}
+function render(){
+ $('notice').textContent=''
+ if(!current){$('card').innerHTML='<div class="empty">'+(rows.length?'未找到匹配的题型':'暂时没有已发布的题型')+'</div>';return}
+ const [name,method,risk,q,a]=current.fields.map(esc)
+ $('card').innerHTML=`<span class="tag">${esc(current.group)} · ${esc(current.code)}</span> <small>${esc(current.location)}</small><h2>${name}</h2>
+ <div class="box"><small>例题</small>${q}<details><summary>查看答案</summary>${a}</details></div>
+ <div><h3>怎么想</h3>${method}<h3>容易出错的地方</h3>${risk}</div>
+ ${current.practice.length?'<div class="line"><select id="count" aria-label="题量"><option value="1">1 题</option><option value="3" selected>3 题</option><option value="5">5 题</option></select><button class="primary" id="make">出相似题</button></div>':''}
+ <section id="paper"></section>`
+}
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('button');if(!b)return
+ if(b.dataset.i!=null){selected=shown[b.dataset.i].code;filter();return}
+ if(b.id==='make'){
+ let item=current,qs=practice(item.code,+$('count').value)
+ if(item!==current)return
+ let answers=qs.map(x=>'<li>'+esc(x[1])+'</li>').join('')
+ $('paper').innerHTML='<h2 class="print">'+esc(item.fields[0])+' · 练习单</h2><div class="print">姓名 __________　日期 __________</div><ol>'+qs.map(x=>'<li>'+esc(x[0])+'</li>').join('')+'</ol><details><summary>核对答案</summary><ol>'+answers+'</ol></details><div class="bar"><button onclick="window.print()">打印练习</button><label><input type="checkbox" onchange="$(\'answers\').hidden=!this.checked"> 另附答案页</label></div><div id="answers" hidden><div class="print answers">参考答案<ol>'+answers+'</ol></div></div>'
+ $('paper').scrollIntoView({block:'nearest'})
+ }
+})
+$('search').oninput=$('category').onchange=filter
+load()
+</script></html>

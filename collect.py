@@ -35,11 +35,20 @@ def load_config():
 def run_dws(args, cwd):
     """运行 dws 命令，返回 (returncode, stdout)。"""
     cmd = ["dws"] + args
-    proc = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True)
+    proc = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=150)
     return proc.returncode, proc.stdout
 
 
-def collect_teacher(group, teacher, date_str, day_dir, force):
+def message_query(group, teacher, date_str):
+    tomorrow = datetime.date.fromisoformat(date_str) + datetime.timedelta(days=1)
+    return [
+        "chat", "+chat-messages", "--group", group, "--sender", teacher["sender_id"],
+        "--start", date_str + "T00:00:00+08:00", "--end", tomorrow.isoformat() + "T00:00:00+08:00",
+        "--order", "asc", "--page-all", "--format", "json",
+    ]
+
+
+def collect_teacher(group, teacher, date_str, day_dir, force, *, strict=False):
     """采集一位老师当日消息，返回处理结果 dict；当日无消息返回 None。"""
     subject = teacher["subject"]
     raw_name = f"raw_{subject}.json"
@@ -54,18 +63,10 @@ def collect_teacher(group, teacher, date_str, day_dir, force):
         elif os.path.isdir(p):
             shutil.rmtree(p)
 
-    start = f"{date_str}T00:00:00+08:00"
-    end_next = (datetime.date.fromisoformat(date_str) + datetime.timedelta(days=1)).isoformat()
-    args = [
-        "chat", "+chat-messages",
-        "--group", group,
-        "--sender", teacher["sender_id"],
-        "--start", start, "--end", end_next + "T00:00:00+08:00",
-        "--order", "asc", "--page-all",
+    args = message_query(group, teacher, date_str) + [
         "--download-resources",
         "--output", f"./{raw_name}", "--overwrite",
         "--output-dir", f"./{res_name}",
-        "--format", "json",
     ]
     rc, stdout = run_dws(args, day_dir)
 
@@ -81,6 +82,9 @@ def collect_teacher(group, teacher, date_str, day_dir, force):
         except (json.JSONDecodeError, TypeError):
             raw = None
 
+    if strict and (rc or not raw or not raw.get("complete") or raw.get("hasMore")
+                   or raw.get("failures") or raw.get("partial") or "messages" not in raw):
+        raise RuntimeError(f"dws 查询不完整 (code={rc})")
     if raw is None or "messages" not in (raw or {}):
         print(f"dws 命令失败({rc})，无法获取 {subject} 消息:\n{stdout[:2000]}", file=sys.stderr)
         sys.exit(1)
@@ -91,6 +95,8 @@ def collect_teacher(group, teacher, date_str, day_dir, force):
         print(f"警告: {subject} 消息读取不完整 (stopReason={raw.get('stopReason')}, failures={raw.get('failures')})",
               file=sys.stderr)
     downloads = raw.get("resourceDownloads") or {}
+    if strict and (downloads.get("failures") or downloads.get("ok") is False):
+        raise RuntimeError("附件下载失败")
     if not downloads.get("ok"):
         print(f"警告: {subject} 资源下载存在失败: {downloads.get('failures')}", file=sys.stderr)
 
@@ -110,6 +116,9 @@ def collect_teacher(group, teacher, date_str, day_dir, force):
         if os.path.isfile(local):
             res_map[d["resourceId"]] = local
 
+    if strict and any(ref.get("resourceId") not in res_map
+                      for msg in messages for ref in msg.get("resourceRefs") or []):
+        raise RuntimeError("缺少附件")
     return {
         "subject": subject,
         "teacher": teacher["name"],
@@ -269,7 +278,7 @@ def write_feedback_md(day_dir, date_str, sections):
         f.write("\n".join(lines))
 
 
-def write_homework_txt(day_dir, date_str, sections):
+def write_homework_txt(day_dir, date_str, sections, *, clipboard=True):
     lines = [f"📚 今日作业 {date_str}", ""]
     for s in sections:
         lines.append(f"【{s['subject']}】")
@@ -283,6 +292,8 @@ def write_homework_txt(day_dir, date_str, sections):
     path = os.path.join(day_dir, "homework.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write(content)
+    if not clipboard:
+        return content
     # 复制到剪贴板（仅 macOS）
     try:
         subprocess.run(["pbcopy"], input=content, text=True, check=True)
@@ -437,8 +448,9 @@ render();
 """
     html_content = tpl.replace("__DAYS__", days_json)
     out_path = os.path.join(archive_dir, "index.html")
-    with open(out_path, "w", encoding="utf-8") as f:
+    with open(out_path + ".tmp", "w", encoding="utf-8") as f:
         f.write(html_content)
+    os.replace(out_path + ".tmp", out_path)
     print(f"查看页已生成: {out_path}")
     return out_path
 
